@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="234" viewBox="0 0 1080 234">
+<defs><linearGradient id="g"><stop stop-color="#53d6d0"/><stop offset=".6" stop-color="#8398ff"/><stop offset="1" stop-color="#be89fa"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#707bff" stop-opacity=".44"/><stop offset="1" stop-color="#707bff" stop-opacity="0"/></radialGradient>
+<clipPath id="type"><rect class="type" width="659" height="150"/></clipPath>
+<style>@keyframes type{from{width:0}to{width:659px}}@keyframes pulse{50%{opacity:.15}}@keyframes write{0%,10%{stroke-dashoffset:110}55%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:110}}@keyframes steam{50%{transform:translateY(-6px);opacity:.35}}@keyframes glide{to{stroke-dashoffset:-1100}}@media(prefers-reduced-motion:no-preference){.type{animation:type 1.4s steps(14,end) both}.blink{animation:pulse 1.6s ease-in-out infinite}.code{animation:write 5s infinite}.steam{animation:steam 3s ease-in-out infinite}.glide{animation:glide 9s linear infinite}}</style></defs>
+<rect width="1080" height="234" rx="18" fill="#f1f5ff"/>
+<g font-family="Arial,sans-serif"><text x="38" y="53" fill="#02776c" font-family="monospace" font-size="21" letter-spacing="2">FULL-STACK DEVELOPER</text>
+<text x="34" y="119" font-size="55" font-weight="bold" letter-spacing="-2" fill="#162445" clip-path="url(#type)">Hi, I’m Devesh Singh</text>
+<text x="38" y="176" font-size="27" fill="#445779">Web apps · Applied AI · India</text></g>
+<g transform="translate(635 0)"><ellipse cx="210" cy="117" rx="221" ry="116" fill="url(#halo)"/>
+<path d="M8 193H417" stroke="url(#g)" stroke-width="4"/>
+<path d="M188 149h38l5 30h26v7H157v-7h26Z" fill="#59689d"/>
+<rect x="85" y="27" width="246" height="137" rx="11" fill="#161d37" stroke="url(#g)" stroke-width="3"/>
+<rect x="95" y="36" width="226" height="115" rx="5" fill="#080e20"/>
+<path d="M96 56h224M138 57v93" stroke="#334268" stroke-width="2"/>
+<circle cx="107" cy="46" r="3" fill="#fa92a7"/><circle cx="118" cy="46" r="3" fill="#ffce83"/><circle cx="129" cy="46" r="3" fill="#5bedd1"/>
+<g stroke-width="5" stroke-linecap="round"><path d="M105 69h21" stroke="#344269"/><path d="M151 69h74" stroke="#ac8bff" /><path d="M105 82h21" stroke="#344269"/><path d="M165 82h99" stroke="#52e3d3" /><path d="M105 95h21" stroke="#344269"/><path d="M177 95h57" stroke="#80b3ff" /><path d="M105 108h21" stroke="#344269"/><path d="M177 108h88" stroke="#ac8bff" class="code" stroke-dasharray="110"/><path d="M105 121h21" stroke="#344269"/><path d="M165 121h38" stroke="#52e3d3" /><path d="M105 134h21" stroke="#344269"/><path d="M151 134h65" stroke="#80b3ff" /></g>
+<path class="blink" stroke="#fff" stroke-width="3" d="M224 128v13"/>
+<path d="M131 191l11-11h132l11 11Z" fill="#9ba7de"/>
+<path d="M51 167Q21 160 22 126Q52 131 51 167M52 166Q43 115 66 103Q77 131 52 166M55 168Q59 135 81 139Q77 164 55 168" fill="#47cbb0"/>
+<path d="M32 161h41l-6 30H38Z" fill="#8076d9"/>
+<path d="M380 158q29 -3 13 17h-12" fill="none" stroke="#ab98ef" stroke-width="5"/><path d="M347 149h39v29q0 13-14 13h-12q-13 0-13-13Z" fill="#a18ce9"/>
+<path class="steam" d="M361 139q-9-7 0-14t0-14m12 28q-9-6 0-13" fill="none" stroke="#445779" stroke-width="3" stroke-linecap="round"/>
+</g><path d="M24 228H1056" stroke="#cdd8f7" stroke-width="2"/><path class="glide" d="M24 228H1056" stroke="url(#g)" stroke-width="3" stroke-dasharray="160 940"/></svg>

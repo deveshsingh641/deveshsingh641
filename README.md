@@ -1,10 +1,17 @@
-<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/wave.svg" alt="Devesh Singh · Full-stack developer · Applied AI">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/studio/dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/studio/light.svg" alt="Hi, I’m Devesh Singh · Full-stack developer · Web apps and applied AI · India">
+</picture>
 
 I build tools for exploring classroom feedback, reviewing résumés and mapping farm data. I’m studying IT at **ABES Engineering College** and graduate in **2027**.
 
-🟢 Open to internships and full time roles　·　[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/) · [Email](mailto:deveshsingh20666@gmail.com) · [X](https://x.com/harshhere_666)
+🟢 **Open to internships and full-time roles**
 
-<img width="370" src="https://skillicons.dev/icons?i=ts,react,nodejs,express,python,fastapi,mongodb,git&amp;theme=dark" alt="TypeScript, React, Node.js, Express, Python, FastAPI, MongoDB and Git">
+[![Portfolio](https://img.shields.io/badge/Portfolio-151d33?style=flat-square&logo=googlechrome&logoColor=67e8d4)](https://www.deveshdev.live/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-151d33?style=flat-square&logo=linkedin&logoColor=93baff)](https://linkedin.com/in/devesh-singh-0b234928b/) [![Email](https://img.shields.io/badge/Email-151d33?style=flat-square&logo=gmail&logoColor=ff9787)](mailto:deveshsingh20666@gmail.com) [![X](https://img.shields.io/badge/X-151d33?style=flat-square&logo=x&logoColor=ffffff)](https://x.com/harshhere_666)
+
+### Tech stack
+
+<img width="150" src="https://skillicons.dev/icons?i=ts,react,tailwind,nextjs" alt="Frontend — TypeScript, React, Tailwind CSS, Next.js">　<img width="150" src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" alt="Backend — Node.js, Express, Python, FastAPI">　<img width="110" src="https://skillicons.dev/icons?i=mongodb,mysql,git" alt="Data and tools — MongoDB, MySQL, Git">
 
 ### Selected projects
 
@@ -68,7 +75,9 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
 
 </details>
 
-### Contributions
+### GitHub activity
+
+Latest commits　[![ClassIntel last commit](https://img.shields.io/github/last-commit/deveshsingh641/ClassIntel?label=ClassIntel&color=82dfcc&labelColor=192139&style=flat-square)](https://github.com/deveshsingh641/ClassIntel/commits) [![ResumeRoast last commit](https://img.shields.io/github/last-commit/deveshsingh641/ResumeRoast?label=ResumeRoast&color=82dfcc&labelColor=192139&style=flat-square)](https://github.com/deveshsingh641/ResumeRoast/commits) [![Gen_AI_Project last commit](https://img.shields.io/github/last-commit/deveshsingh641/Gen_AI_Project?label=Gen_AI_Project&color=82dfcc&labelColor=192139&style=flat-square)](https://github.com/deveshsingh641/Gen_AI_Project/commits)
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake-dark.svg"/>
@@ -76,11 +85,5 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
     <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake.svg"/>
   </picture>
 
-<details>
-<summary>GitHub statistics and language breakdown</summary>
-
-<img alt="GitHub statistics" width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=deveshsingh641&theme=2077"/>
-<img alt="Repositories by language" width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deveshsingh641&theme=2077"/>
-<img alt="Commits by language" width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=deveshsingh641&theme=2077"/>
-
-</details>
+<img alt="GitHub statistics" width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=deveshsingh641&theme=tokyonight"/>
+<img alt="Repositories by language" width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deveshsingh641&theme=tokyonight"/>
