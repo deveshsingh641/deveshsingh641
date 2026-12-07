@@ -8,6 +8,8 @@ on:
     paths:
       - '.github/workflows/byte.yml'
       - 'scripts/byte.py'
+      - 'scripts/evolution.py'
+      - 'scripts/check_links.py'
 permissions:
   contents: write
 concurrency:
@@ -22,11 +24,22 @@ jobs:
         with:
           ref: main
       - run: python3 scripts/byte.py
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Publish changed sections
         run: |
-          git diff --quiet -- README.md && exit 0
+          git add README.md assets/byte/today.svg assets/byte/unlocked.json
+          git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md
           git commit -m 'Refresh Byte and public project activity'
           git push origin HEAD:main
+
+  links:
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_links.py

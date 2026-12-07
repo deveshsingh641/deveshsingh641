@@ -37,7 +37,7 @@ def latest(repo):
 def refresh(text, now, fetch=latest):
     now = now.astimezone(IST)
     scene = SCENES[now.hour // 6]
-    text = section(text, 'scene', f'<img width="100%" src="{ROOT}{scene}.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at {scene} (IST)">')
+    text = section(text, 'scene', f'<img width="100%" src="{ROOT}today.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at {scene} (IST)">')
     week = (now.date() - date(2026, 12, 7)).days // 7
     question, code, hint, fix = PUZZLES[week % len(PUZZLES)]
     text = section(text, 'puzzle', f"""<details>
@@ -81,4 +81,7 @@ def refresh(text, now, fetch=latest):
 
 if __name__ == '__main__':
     path = Path('README.md')
-    path.write_text(refresh(path.read_text(encoding='utf-8'), datetime.now(IST)), encoding='utf-8')
+    from evolution import render
+    now = datetime.now(IST)
+    render(now)
+    path.write_text(refresh(path.read_text(encoding='utf-8'), now), encoding='utf-8')

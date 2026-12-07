@@ -31,6 +31,15 @@ The default order is lexicographic. Compare numbers directly.
 
 <img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
 
+<details>
+<summary>How Byte evolves · weather and unlocks</summary>
+
+The rooftop follows IST and uses [Open-Meteo](https://open-meteo.com/) weather for New Delhi, refreshed about every six hours. Look for winter lights, spring petals, monsoon leaves and autumn colours.
+
+Byte keeps every upgrade once earned. The first 100 stars across original public repos unlock a gold collar. At 500 and 1,000 contributions in the past year, a keyboard and dual monitors appear. A hoodie arrives at 100 followers and a robot joins at 50 merged pull requests.
+
+</details>
+
 ### Selected projects
 
 <img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/0.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ClassIntel](https://github.com/deveshsingh641/ClassIntel)** — Ask questions about lecture feedback and explore sentiment trends. [Demo](https://lecture-feedback-system.vercel.app)
@@ -42,6 +51,21 @@ The default order is lexicographic. Compare numbers directly.
 <img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/3.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Portfolio](https://www.deveshdev.live/)** — Explore my work in an interactive Three.js site.
 
 <img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/4.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project)** — Try Arena360 AI’s stadium assistant. [Demo](https://gen-ai-project-beryl.vercel.app)
+
+<details>
+<summary><b>Watch five animated walkthroughs</b> · Illustrative examples</summary>
+
+[![ClassIntel workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/ClassIntel.svg)](https://lecture-feedback-system.vercel.app)
+
+[![AgriSense workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/AgriSense.svg)](https://www.deveshdev.live/?project=agrisense)
+
+[![ResumeRoast workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/ResumeRoast.svg)](https://resume-roast-lemon.vercel.app)
+
+[![Portfolio workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/Portfolio.svg)](https://www.deveshdev.live/)
+
+[![Arena360 AI workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/Arena360-AI.svg)](https://gen-ai-project-beryl.vercel.app)
+
+</details>
 
 <details>
 <summary><b>Inside the builds</b> · Design decisions and tech stacks</summary>
@@ -98,6 +122,8 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
 ### Tech stack
 
 <img width="150" src="https://skillicons.dev/icons?i=ts,react,tailwind,nextjs" alt="Frontend — TypeScript, React, Tailwind CSS, Next.js">　<img width="150" src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" alt="Backend — Node.js, Express, Python, FastAPI">　<img width="110" src="https://skillicons.dev/icons?i=mongodb,mysql,git" alt="Data and tools — MongoDB, MySQL, Git">
+
+[Deployment and link checks](https://github.com/deveshsingh641/deveshsingh641/actions/workflows/byte.yml)
 
 ### Latest public commits
 
