@@ -2,7 +2,7 @@
 
 I build tools for exploring classroom feedback, reviewing résumés and mapping farm data. I’m studying IT at **ABES Engineering College** and graduate in **2027**.
 
-🟢 Open to six-month internships from January 2027　·　[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/) · [Email](mailto:deveshsingh20666@gmail.com) · [X](https://x.com/harshhere_666)
+🟢 Open to internships and full time roles　·　[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/) · [Email](mailto:deveshsingh20666@gmail.com) · [X](https://x.com/harshhere_666)
 
 <img width="370" src="https://skillicons.dev/icons?i=ts,react,nodejs,express,python,fastapi,mongodb,git&amp;theme=dark" alt="TypeScript, React, Node.js, Express, Python, FastAPI, MongoDB and Git">
 
