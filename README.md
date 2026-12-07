@@ -1,35 +1,35 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/night.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/dusk.svg" alt="Devesh Singh · Full-stack developer and applied AI · Byte the rooftop cat has one bug left">
-</picture>
+<!-- scene -->
+<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/midnight.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at midnight (IST)">
+<!-- /scene -->
 
 I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build apps that help people make sense of lecture feedback, farm data and résumés.
 
 🟢 **Open to internships and full-time roles**　·　[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/) · [Email](mailto:deveshsingh20666@gmail.com) · [X](https://x.com/harshhere_666)
 
+<!-- puzzle -->
 <details>
-<summary>🐾 <b>Byte’s last bug</b>　Can you spot it before the cat falls asleep?</summary>
+<summary>🐾 <b>Byte’s weekly bug</b> · Why does the slowest build come first?</summary>
 
-Byte is sorting three build times, in seconds. Why does the slowest build come first?
-
-```js
-const times = [2, 10, 3];
-console.log(times.sort()); // [10, 2, 3]
-```
+~~~js
+[2, 10, 3].sort()
+~~~
 
 <details>
-<summary>Show the fix</summary>
+<summary>Reveal the fix</summary>
 
-JavaScript’s default `sort()` compares strings, so `"10"` comes before `"2"`. Give it a numeric comparator.
+The default order is lexicographic. Compare numbers directly.
 
-```js
-times.sort((a, b) => a - b); // [2, 3, 10]
-```
+~~~js
+[2, 10, 3].sort((a, b) => a - b)
+~~~
 
-<img width="200" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/fixed.svg" alt="Byte says all green!">
+<img width="160" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/fixed.svg" alt="Byte says all green!">
 
 </details>
 </details>
+<!-- /puzzle -->
+
+<img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
 
 ### Selected projects
 
@@ -93,9 +93,21 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
 
 </details>
 
+<img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
+
 ### Tech stack
 
 <img width="150" src="https://skillicons.dev/icons?i=ts,react,tailwind,nextjs" alt="Frontend — TypeScript, React, Tailwind CSS, Next.js">　<img width="150" src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" alt="Backend — Node.js, Express, Python, FastAPI">　<img width="110" src="https://skillicons.dev/icons?i=mongodb,mysql,git" alt="Data and tools — MongoDB, MySQL, Git">
+
+### Latest public commits
+
+<!-- activity -->
+- 06 Dec 2026 · **[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast/commit/16116c21a83aeff5c597affd6b3a81a997f24bab)** · `fix(full-audit): resolve database, backend service/router, and frontend…`
+- 17 Aug 2026 · **[ClassIntel](https://github.com/deveshsingh641/ClassIntel/commit/66d2aaf680072d23e7fdd1a4da4bf5fdea73cd9d)** · `fix: non-blocking startup and instant health checks`
+- 10 Jul 2026 · **[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project/commit/2ad2041e43d6a3f4ee8e498c772d5ec612c244ed)** · `security: pass api key in x-goog-api-key header and escape innerHTML…`
+<!-- /activity -->
+
+<img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
 
 ### After hours
 
@@ -108,11 +120,12 @@ Byte’s nightly visitor follows my GitHub contributions.
   </picture>
 
 <details>
-<summary><b>GitHub activity</b> · Latest commits, stats and languages</summary>
-
-Latest commits　[![ClassIntel last commit](https://img.shields.io/github/last-commit/deveshsingh641/ClassIntel?label=ClassIntel&color=82dfcc&labelColor=192139&style=flat-square)](https://github.com/deveshsingh641/ClassIntel/commits) [![ResumeRoast last commit](https://img.shields.io/github/last-commit/deveshsingh641/ResumeRoast?label=ResumeRoast&color=82dfcc&labelColor=192139&style=flat-square)](https://github.com/deveshsingh641/ResumeRoast/commits) [![Gen_AI_Project last commit](https://img.shields.io/github/last-commit/deveshsingh641/Gen_AI_Project?label=Gen_AI_Project&color=82dfcc&labelColor=192139&style=flat-square)](https://github.com/deveshsingh641/Gen_AI_Project/commits)
+<summary><b>GitHub activity</b> · Stats and languages</summary>
 
 <img alt="GitHub statistics" width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=deveshsingh641&theme=tokyonight"/>
 <img alt="Repositories by language" width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deveshsingh641&theme=tokyonight"/>
 
 </details>
+
+[![Byte waves goodbye](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/bye.svg)](https://www.deveshdev.live/)
+
