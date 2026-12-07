@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="54" viewBox="0 0 352 54">
+<title>Devesh Singh</title>
+<style>
+@keyframes cursor{0%,45%{opacity:1}55%,95%{opacity:.12}}
+@keyframes flow{to{stroke-dashoffset:-310}}
+@keyframes type{from{width:0}to{width:260px}}
+@media (prefers-reduced-motion:no-preference){
+.caret{animation:cursor 1.35s ease-in-out infinite}
+.trace{animation:flow 5s linear infinite}
+.reveal{animation:type 1s steps(12,end) both}
+}
+</style>
+<defs><clipPath id="mask"><rect class="reveal" x="38" y="0" width="260" height="47"/></clipPath></defs>
+<path d="M4 12l13 13L4 38" fill="none" stroke="#66e4d7" stroke-width="4" stroke-linecap="round"/>
+<text x="38" y="36" clip-path="url(#mask)" font-family="monospace" font-size="34" font-weight="bold" fill="#eef3ff">Devesh Singh</text>
+<path class="caret" d="M291 38h18" stroke="#ba9aff" stroke-width="4"/>
+<path class="trace" d="M0 51h310" stroke="#78dbff" stroke-width="2" stroke-dasharray="42 268" stroke-linecap="round"/>
+</svg>
