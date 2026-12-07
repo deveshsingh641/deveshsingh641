@@ -1,22 +1,22 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signature-dark.svg">
-  <img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signature-light.svg" width="352" alt="Devesh Singh">
-</picture>
+<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/wave.svg" alt="Devesh Singh · Full-stack developer · Applied AI">
 
-I build full-stack apps with **TypeScript, React, Node.js and Python**. I’m especially interested in how AI can help people make sense of feedback.
+I build tools for exploring classroom feedback, reviewing résumés and mapping farm data. I’m studying IT at **ABES Engineering College** and graduate in **2027**.
 
-B.Tech IT · ABES Engineering College · 2027 · India  
-Open to six-month internships starting January 2027.
+🟢 Open to six-month internships from January 2027　·　[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/) · [Email](mailto:deveshsingh20666@gmail.com) · [X](https://x.com/harshhere_666)
 
-[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/) · [Email](mailto:deveshsingh20666@gmail.com) · [X](https://x.com/harshhere_666)
+<img width="370" src="https://skillicons.dev/icons?i=ts,react,nodejs,express,python,fastapi,mongodb,git&amp;theme=dark" alt="TypeScript, React, Node.js, Express, Python, FastAPI, MongoDB and Git">
 
 ### Selected projects
 
-- **[ClassIntel](https://github.com/deveshsingh641/ClassIntel)** — Ask questions about lecture feedback and explore sentiment trends. [Demo](https://lecture-feedback-system.vercel.app)
-- **[AgriSense](https://www.deveshdev.live/?project=agrisense)** · Team project — Map weather, soil and crop data together.
-- **[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast)** — Get feedback on a résumé and compare drafts. [Demo](https://resume-roast-lemon.vercel.app)
-- **[Portfolio](https://www.deveshdev.live/)** — Explore my work in an interactive Three.js site.
-- **[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project)** — Try Arena360 AI’s stadium assistant. [Demo](https://gen-ai-project-beryl.vercel.app)
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/0.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ClassIntel](https://github.com/deveshsingh641/ClassIntel)** — Ask questions about lecture feedback and explore sentiment trends. [Demo](https://lecture-feedback-system.vercel.app)
+
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/1.svg" width="23" align="absmiddle" alt=""> &nbsp;**[AgriSense](https://www.deveshdev.live/?project=agrisense)** · Team project — Map weather, soil and crop data together.
+
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/2.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast)** — Get feedback on a résumé and compare drafts. [Demo](https://resume-roast-lemon.vercel.app)
+
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/3.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Portfolio](https://www.deveshdev.live/)** — Explore my work in an interactive Three.js site.
+
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/4.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project)** — Try Arena360 AI’s stadium assistant. [Demo](https://gen-ai-project-beryl.vercel.app)
 
 <details>
 <summary><b>Inside the builds</b> · Design decisions and tech stacks</summary>
