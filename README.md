@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://www.deveshdev.live/"><img width="99%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/skyline.svg" alt="Devesh Singh · Full-stack developer · Applied AI · India · Class of 2027"></a>
+<a href="https://www.deveshdev.live/"><img width="99%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/orbit/eclipse.svg" alt="Devesh Singh · Full-stack developer · Applied AI · India · Class of 2027"></a>
 
-<a href="https://github.com/deveshsingh641/ClassIntel"><img width="49%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/classintel.svg" alt="ClassIntel — lecture feedback and analytics"></a> <a href="https://www.deveshdev.live/?project=agrisense"><img width="49%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/agrisense.svg" alt="AgriSense — team project, precision farming maps"></a>
+<a href="https://github.com/deveshsingh641/ClassIntel"><img width="49%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/orbit/classintel.svg" alt="ClassIntel — lecture feedback and analytics"></a> <a href="https://www.deveshdev.live/?project=agrisense"><img width="49%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/orbit/agrisense.svg" alt="AgriSense — team project, precision farming maps"></a>
 
-<a href="https://github.com/deveshsingh641/ResumeRoast"><img width="49%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/resumeroast.svg" alt="ResumeRoast — AI résumé reviews"></a> <a href="https://www.deveshdev.live/"><img width="49%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/portfolio.svg" alt="Portfolio — interactive 3D showcase"></a>
+<a href="https://github.com/deveshsingh641/ResumeRoast"><img width="49%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/orbit/resumeroast.svg" alt="ResumeRoast — AI résumé reviews"></a> <a href="https://www.deveshdev.live/"><img width="49%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/orbit/portfolio.svg" alt="Portfolio — interactive 3D showcase"></a>
 
-<a href="https://github.com/deveshsingh641/Gen_AI_Project"><img width="49%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/arena360.svg" alt="Gen_AI_Project — Arena360 AI for stadiums"></a> <a href="mailto:deveshsingh20666@gmail.com"><img width="49%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/contact.svg" alt="Email Devesh about internships"></a>
+<a href="https://github.com/deveshsingh641/Gen_AI_Project"><img width="49%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/orbit/arena360.svg" alt="Gen_AI_Project — Arena360 AI for stadiums"></a> <a href="mailto:deveshsingh20666@gmail.com"><img width="49%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/orbit/contact.svg" alt="Email Devesh about internships"></a>
 
 **[LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/)**　 ·　 [Portfolio](https://www.deveshdev.live/)　 ·　 [Email](mailto:deveshsingh20666@gmail.com)　 ·　 [X](https://x.com/harshhere_666)
 
@@ -14,7 +14,7 @@
 
 I’m Devesh, an IT student at **ABES Engineering College**. I build web apps with TypeScript, React, Node.js and Python. I’m available for a six-month internship starting in January 2027.
 
-### Try the projects
+**Live demos and case study**
 
 [ClassIntel](https://lecture-feedback-system.vercel.app) · [AgriSense (team case study)](https://www.deveshdev.live/?project=agrisense) · [ResumeRoast](https://resume-roast-lemon.vercel.app) · [Portfolio](https://www.deveshdev.live/) · [Arena360 AI](https://gen-ai-project-beryl.vercel.app)
 
@@ -68,11 +68,16 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
 
 </details>
 
+<details>
+<summary><b>Contribution history</b> · Animated calendar</summary>
+
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake.svg"/>
     <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake.svg"/>
   </picture>
+
+</details>
 
 <details>
 <summary>GitHub statistics and language breakdown</summary>
@@ -82,3 +87,5 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
 <img alt="Commits by language" width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=deveshsingh641&theme=2077"/>
 
 </details>
+
+<img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/orbit/horizon.svg">
