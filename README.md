@@ -1,200 +1,63 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=240&section=header&text=Devesh%20Singh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer%20%E2%80%A2%20DSA%20Enthusiast%20%E2%80%A2%20Open%20Source&descAlignY=58&descSize=18&descColor=a78bfa"/>
+<img width="100%" alt="Devesh Singh — MERN stack developer, problem solver and open-source enthusiast" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=240&section=header&text=Devesh%20Singh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer%20%E2%80%A2%20DSA%20Enthusiast%20%E2%80%A2%20Open%20Source&descAlignY=58&descSize=18&descColor=a78bfa"/>
 
-<!-- Typing SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1000&color=A78BFA&center=true&vCenter=true&random=false&width=700&lines=Hey+there!+I'm+Devesh+Singh+%F0%9F%91%8B;MERN+Stack+Developer+%F0%9F%9A%80;DSA+%26+Problem+Solver+%F0%9F%A7%A9;Building+Full-Stack+Magic+%E2%9C%A8;Always+learning%2C+always+shipping+%F0%9F%8C%B1" alt="Typing SVG"/>
+[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/) · [X](https://x.com/harshhere_666) · [Email](mailto:deveshsingh20666@gmail.com)
 
-<br/>
-
-<a href="https://linkedin.com/in/devesh-singh-0b234928b/">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://twitter.com/harshhere_666">
-  <img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white"/>
-</a>
-<a href="https://www.deveshdev.live/">
-  <img src="https://img.shields.io/badge/Portfolio-%23a78bfa.svg?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
-<a href="mailto:deveshsingh20666@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=deveshsingh641&label=Profile+Views&color=a78bfa&style=flat-square"/>
-&nbsp;
-<img src="https://img.shields.io/github/followers/deveshsingh641?label=Followers&style=flat-square&color=a78bfa"/>
-&nbsp;
-<img src="https://img.shields.io/badge/dynamic/json?color=a78bfa&label=Public+Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdeveshsingh641&style=flat-square"/>
-
-<br/><br/>
-
-[About Me](#-about-me) &nbsp;•&nbsp; [Tech Stack](#-tech-stack) &nbsp;•&nbsp; [GitHub Stats](#-github-stats) &nbsp;•&nbsp; [Projects](#-featured-projects) &nbsp;•&nbsp; [Connect](#-lets-connect)
+[About me](#about-me) · [Featured projects](#featured-projects) · [Tech stack](#tech-stack) · [GitHub activity](#github-activity) · [Connect](#connect)
 
 </div>
 
----
+## About me
 
-## 🙋‍♂️ About Me
+I'm Devesh Singh, a full-stack developer based in India. I build web apps with React, Node.js, Express and MongoDB. My projects explore how people use data, from understanding classroom feedback to tracking personal expenses.
 
-```ts
-const devesh = {
-  name      : "Devesh Singh",
-  role      : "MERN Stack Developer",
-  location  : "India 🇮🇳",
-  portfolio : "https://www.deveshdev.live/",
+I'm currently practising data structures and algorithms and learning more about system design and cloud deployment.
 
-  currentlyBuilding : "Full-stack MERN projects",
-  openTo            : ["Internships", "Freelance", "Open Source Collabs"],
+## Featured projects
 
-  funFact : "I debug with console.log and I'm not ashamed 😄",
-  contact : "deveshsingh20666@gmail.com",
-};
-```
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [ClassIntel](https://github.com/deveshsingh641/ClassIntel) · [Demo](https://lecture-feedback-system.vercel.app) | Analyses student feedback, highlights students who may need support and answers questions about feedback. | React, TypeScript, Express, MongoDB |
+| [Arena360 AI](https://github.com/deveshsingh641/Gen_AI_Project) · [Demo](https://gen-ai-project-beryl.vercel.app) | Combines live stadium data with AI assistance for fans and operations teams. | JavaScript, Gemini API |
+| [MoneyMate](https://github.com/deveshsingh641/money_mate_project) | Tracks personal finances on mobile. | Flutter, Dart |
+| [AURA Store](https://github.com/deveshsingh641/E-Commerce-Web-Application) | Handles online shopping, checks prices on the server and tracks orders. | React, Express, MongoDB |
+| [TaskFlow](https://github.com/deveshsingh641/TaskFlow) | Keeps task updates in sync across connected clients in real time. | React, Express, SQLite, WebSockets |
+| [DevPulse](https://github.com/deveshsingh641/Blog-Platform-with-Comments) | Lets authors publish posts and readers reply in nested discussions. | Node.js, SQLite, JWT |
 
-- 🔭 &nbsp;Building production-ready **full-stack MERN** apps
-- 🌱 &nbsp;Sharpening **DSA**, **System Design** & **Cloud** skills
-- 👯 &nbsp;Open to collaborate on **web dev** & **open-source** projects
-- 💬 &nbsp;Ask me about **React, Node.js, MongoDB, JavaScript or DSA**
-- ⚡ &nbsp;Fun fact: I've built a Gen AI project, a Flutter finance app *and* a classroom analytics platform — all at once
+## Tech stack
 
----
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap |
+| Backend and data | Node.js, Express, MongoDB, MySQL, Oracle, SQLite, Firebase |
+| Mobile | Flutter, Dart, Android Studio |
+| Other languages | C++, C, Python, Java |
+| Tools and cloud | Git, GitHub, Postman, Google Cloud, Figma, VS Code |
 
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&perline=8"/>
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,oracle,firebase,gcp,postman&perline=8"/>
-
-**Languages & Tools**
-
-<img src="https://skillicons.dev/icons?i=cpp,c,java,python,dart,flutter,git,github,figma,vscode,androidstudio&perline=8"/>
-
-</div>
-
----
-
-## 📊 GitHub Stats
+## GitHub activity
 
 <div align="center">
 
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=deveshsingh641&theme=2077"/>
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deveshsingh641&theme=2077"/>
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=deveshsingh641&theme=2077"/>
-
-<br/>
-
-<img width="60%" src="https://streak-stats.demolab.com/?user=deveshsingh641&theme=midnight-purple&hide_border=true"/>
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-<img src="https://github-readme-trophy.vercel.app/?username=deveshsingh641&theme=discord&no-frame=true&column=7&margin-w=8&margin-h=8"/>
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=deveshsingh641&theme=tokyo-night&hide_border=true&area=true&area_color=a78bfa&color=a78bfa&line=7c3aed&point=ffffff"/>
-</div>
-
-<!-- 🐍 Snake appears here once you set up the GitHub Action — see setup notes below -->
-<div align="center">
-  <picture>
+<picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake.svg"/>
     <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake.svg"/>
   </picture>
-</div>
 
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/deveshsingh641/ClassIntel"><img width="45%" src="https://gh-card.dev/repos/deveshsingh641/ClassIntel.svg?fullname=1&theme=dark"/></a>
-<a href="https://github.com/deveshsingh641/Gen_AI_Project"><img width="45%" src="https://gh-card.dev/repos/deveshsingh641/Gen_AI_Project.svg?fullname=1&theme=dark"/></a>
-
-<br/>
-
-<a href="https://github.com/deveshsingh641/money_mate_project"><img width="45%" src="https://gh-card.dev/repos/deveshsingh641/money_mate_project.svg?fullname=1&theme=dark"/></a>
-<a href="https://github.com/deveshsingh641/E-Commerce-Web-Application"><img width="45%" src="https://gh-card.dev/repos/deveshsingh641/E-Commerce-Web-Application.svg?fullname=1&theme=dark"/></a>
+[Contribution history](https://github.com/deveshsingh641?tab=overview) · [All repositories](https://github.com/deveshsingh641?tab=repositories) · [Stars](https://github.com/deveshsingh641?tab=stars)
 
 </div>
 
-<br/>
+<details>
+<summary>GitHub statistics and language breakdown</summary>
 
-| 🗂️ Project | 🔧 Stack | ✨ Highlights | 🔗 |
-|---|---|---|---|
-| **ClassIntel** | React · TypeScript · Node/Express · MongoDB | Academic feedback & analytics — NLP sentiment analysis, at-risk student prediction, RAG-style Q&A, JWT auth | [Code](https://github.com/deveshsingh641/ClassIntel) · [Live](https://lecture-feedback-system.vercel.app) |
-| **Gen AI Project** | JavaScript · Gemini API | Generative AI–powered web app | [Code](https://github.com/deveshsingh641/Gen_AI_Project) · [Live](https://gen-ai-project-beryl.vercel.app) |
-| **MoneyMate** | Flutter · Dart | Personal finance tracker built with Flutter | [Code](https://github.com/deveshsingh641/money_mate_project) |
-| **E-Commerce App** | React · Node.js · MongoDB | Full-featured e-commerce web application | [Code](https://github.com/deveshsingh641/E-Commerce-Web-Application) |
-| **TaskFlow** | JavaScript · Express | Task management & productivity app | [Code](https://github.com/deveshsingh641/TaskFlow) |
-| **Blog Platform** | JavaScript · Node.js | Blog platform with nested comments | [Code](https://github.com/deveshsingh641/Blog-Platform-with-Comments) |
+<img alt="GitHub statistics" width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=deveshsingh641&theme=2077"/>
+<img alt="Repositories by language" width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deveshsingh641&theme=2077"/>
+<img alt="Commits by language" width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=deveshsingh641&theme=2077"/>
 
----
+</details>
 
-## 🔥 What I'm Up To
+## Connect
 
-<div align="center">
-
-![Building](https://img.shields.io/badge/Building-MERN%20Stack%20Projects-a78bfa?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Learning](https://img.shields.io/badge/Learning-System%20Design%20%26%20DSA-7c3aed?style=for-the-badge&logo=bookstack&logoColor=white)
-![Open To](https://img.shields.io/badge/Open%20To-Internships%20%26%20Freelance-6d28d9?style=for-the-badge&logo=handshake&logoColor=white)
-
-</div>
-
----
-
-## 💡 Dev Quote of the Day
-
-<div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark"/>
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://linkedin.com/in/devesh-singh-0b234928b/">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://twitter.com/harshhere_666">
-  <img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white"/>
-</a>
-<a href="https://www.deveshdev.live/">
-  <img src="https://img.shields.io/badge/Portfolio-%23a78bfa.svg?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
-<a href="mailto:deveshsingh20666@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-⭐️ From [deveshsingh641](https://github.com/deveshsingh641) — thanks for stopping by! If you find something useful, don't forget to ⭐ a repo.
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=130&section=footer"/>
-</div>
-
----
+I'm open to internships, freelance work and open-source collaborations. If you're working on a web app or an AI integration, [send me an email](mailto:deveshsingh20666@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/).
