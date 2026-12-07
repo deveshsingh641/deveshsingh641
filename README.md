@@ -1,39 +1,72 @@
 <div align="center">
 
-<img width="100%" alt="Devesh Singh — MERN stack developer, problem solver and open-source enthusiast" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=240&section=header&text=Devesh%20Singh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer%20%E2%80%A2%20DSA%20Enthusiast%20%E2%80%A2%20Open%20Source&descAlignY=58&descSize=18&descColor=a78bfa"/>
+<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/profile-header.svg" alt="Devesh Singh · Full-stack developer · Web and applied AI · Open to internships" />
 
-[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/) · [X](https://x.com/harshhere_666) · [Email](mailto:deveshsingh20666@gmail.com)
-
-[About me](#about-me) · [Featured projects](#featured-projects) · [Tech stack](#tech-stack) · [GitHub activity](#github-activity) · [Connect](#connect)
+**[Portfolio](https://www.deveshdev.live/)**　 ·　 [LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/)　 ·　 [Email](mailto:deveshsingh20666@gmail.com)　 ·　 [X](https://x.com/harshhere_666)
 
 </div>
 
-## About me
+I build web apps that help people make sense of messy information, from a semester of student feedback to a résumé full of vague claims. I work mostly with **TypeScript, React, Node.js and Python**.
 
-I'm Devesh Singh, a full-stack developer based in India. I build web apps with React, Node.js, Express and MongoDB. My projects explore how people use data, from understanding classroom feedback to tracking personal expenses.
+**B.Tech IT · ABES Engineering College · Class of 2027**  
+Based in India and open to six-month software engineering internships starting January 2027.
 
-I'm currently practising data structures and algorithms and learning more about system design and cloud deployment.
+## Selected projects
 
-## Featured projects
+| Project | What you can do | Explore |
+| :--- | :--- | :--- |
+| **[ClassIntel](https://github.com/deveshsingh641/ClassIntel)** | Ask questions about lecture feedback and spot patterns in student sentiment. | [Live demo](https://lecture-feedback-system.vercel.app) |
+| **[AgriSense](https://www.deveshdev.live/?project=agrisense)** <br> Team project | Explore weather, soil and crop data together on an interactive map. | [Case study](https://www.deveshdev.live/?project=agrisense) |
+| **[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast)** | Upload a PDF or DOCX to find vague wording and formatting issues, then compare two résumés side by side. | [Live demo](https://resume-roast-lemon.vercel.app) |
+| **[Portfolio](https://www.deveshdev.live/)** | Browse my work through interactive project pages with 3D visuals. | [Visit site](https://www.deveshdev.live/) |
+| **[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project)** | Explore Arena360 AI’s stadium dashboard or ask the fan assistant a question. | [Live demo](https://gen-ai-project-beryl.vercel.app) |
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [ClassIntel](https://github.com/deveshsingh641/ClassIntel) · [Demo](https://lecture-feedback-system.vercel.app) | Analyses student feedback, highlights students who may need support and answers questions about feedback. | React, TypeScript, Express, MongoDB |
-| [Arena360 AI](https://github.com/deveshsingh641/Gen_AI_Project) · [Demo](https://gen-ai-project-beryl.vercel.app) | Combines live stadium data with AI assistance for fans and operations teams. | JavaScript, Gemini API |
-| [MoneyMate](https://github.com/deveshsingh641/money_mate_project) | Tracks personal finances on mobile. | Flutter, Dart |
-| [AURA Store](https://github.com/deveshsingh641/E-Commerce-Web-Application) | Handles online shopping, checks prices on the server and tracks orders. | React, Express, MongoDB |
-| [TaskFlow](https://github.com/deveshsingh641/TaskFlow) | Keeps task updates in sync across connected clients in real time. | React, Express, SQLite, WebSockets |
-| [DevPulse](https://github.com/deveshsingh641/Blog-Platform-with-Comments) | Lets authors publish posts and readers reply in nested discussions. | Node.js, SQLite, JWT |
+## Engineering notes
 
-## Tech stack
+<details>
+<summary><b>ClassIntel</b> · How does a question become an answer?</summary>
 
-| Area | Technologies |
-| --- | --- |
-| Frontend | React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap |
-| Backend and data | Node.js, Express, MongoDB, MySQL, Oracle, SQLite, Firebase |
-| Mobile | Flutter, Dart, Android Studio |
-| Other languages | C++, C, Python, Java |
-| Tools and cloud | Git, GitHub, Postman, Google Cloud, Figma, VS Code |
+ClassIntel retrieves relevant student comments before generating an answer. That gives instructors two ways to explore a course. They can scan sentiment trends across lectures or ask a specific question about the feedback.
+
+`React` `TypeScript` `Express` `MongoDB` `RAG`
+
+</details>
+
+<details>
+<summary><b>AgriSense</b> · What went into the map?</summary>
+
+As the team's full-stack lead, I worked on bringing six data sources into one interface. Weather, soil, satellite imagery, terrain, crop records and spatial boundaries give users different views of the same area.
+
+`React` `Node.js` `MongoDB` `GIS` `LightGBM`
+
+</details>
+
+<details>
+<summary><b>ResumeRoast</b> · How do different file formats reach the same reviewer?</summary>
+
+The FastAPI backend uses separate readers for PDFs and Word documents. Once the readers extract the text, Gemini reviews it for issues such as unsupported claims and overused phrases. The React interface presents the feedback and lets users compare drafts.
+
+`React` `FastAPI` `Python` `Gemini`
+
+</details>
+
+<details>
+<summary><b>Portfolio</b> · How are the 3D scenes built?</summary>
+
+React Three Fiber brings Three.js scenes into the React component tree. Framer Motion handles interface transitions, while Lenis controls smooth scrolling.
+
+`TypeScript` `Three.js` `React Three Fiber` `Tailwind CSS`
+
+</details>
+
+<details>
+<summary><b>Gen_AI_Project</b> · What happens without an API key?</summary>
+
+Arena360 AI requests structured responses from Gemini when a key is configured. Without one, a local keyword matcher handles familiar questions. This keeps the demo usable with a narrower range of answers.
+
+`JavaScript` `Gemini API` `JSON`
+
+</details>
 
 ## GitHub activity
 
@@ -58,6 +91,11 @@ I'm currently practising data structures and algorithms and learning more about 
 
 </details>
 
-## Connect
+---
 
-I'm open to internships, freelance work and open-source collaborations. If you're working on a web app or an AI integration, [send me an email](mailto:deveshsingh20666@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/).
+<div align="center">
+
+**Have an internship or collaboration in mind?**  
+[Email Devesh](mailto:deveshsingh20666@gmail.com) · [Back to projects](#selected-projects)
+
+</div>
