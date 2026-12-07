@@ -1,17 +1,35 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/studio/dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/studio/light.svg" alt="Hi, I’m Devesh Singh · Full-stack developer · Web apps and applied AI · India">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/night.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/dusk.svg" alt="Devesh Singh · Full-stack developer and applied AI · Byte the rooftop cat has one bug left">
 </picture>
 
-I build tools for exploring classroom feedback, reviewing résumés and mapping farm data. I’m studying IT at **ABES Engineering College** and graduate in **2027**.
+I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build apps that help people make sense of lecture feedback, farm data and résumés.
 
-🟢 **Open to internships and full-time roles**
+🟢 **Open to internships and full-time roles**　·　[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/) · [Email](mailto:deveshsingh20666@gmail.com) · [X](https://x.com/harshhere_666)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-151d33?style=flat-square&logo=googlechrome&logoColor=67e8d4)](https://www.deveshdev.live/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-151d33?style=flat-square&logo=linkedin&logoColor=93baff)](https://linkedin.com/in/devesh-singh-0b234928b/) [![Email](https://img.shields.io/badge/Email-151d33?style=flat-square&logo=gmail&logoColor=ff9787)](mailto:deveshsingh20666@gmail.com) [![X](https://img.shields.io/badge/X-151d33?style=flat-square&logo=x&logoColor=ffffff)](https://x.com/harshhere_666)
+<details>
+<summary>🐾 <b>Byte’s last bug</b>　Can you spot it before the cat falls asleep?</summary>
 
-### Tech stack
+Byte is sorting three build times, in seconds. Why does the slowest build come first?
 
-<img width="150" src="https://skillicons.dev/icons?i=ts,react,tailwind,nextjs" alt="Frontend — TypeScript, React, Tailwind CSS, Next.js">　<img width="150" src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" alt="Backend — Node.js, Express, Python, FastAPI">　<img width="110" src="https://skillicons.dev/icons?i=mongodb,mysql,git" alt="Data and tools — MongoDB, MySQL, Git">
+```js
+const times = [2, 10, 3];
+console.log(times.sort()); // [10, 2, 3]
+```
+
+<details>
+<summary>Show the fix</summary>
+
+JavaScript’s default `sort()` compares strings, so `"10"` comes before `"2"`. Give it a numeric comparator.
+
+```js
+times.sort((a, b) => a - b); // [2, 3, 10]
+```
+
+<img width="200" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/fixed.svg" alt="Byte says all green!">
+
+</details>
+</details>
 
 ### Selected projects
 
@@ -75,9 +93,13 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
 
 </details>
 
-### GitHub activity
+### Tech stack
 
-Latest commits　[![ClassIntel last commit](https://img.shields.io/github/last-commit/deveshsingh641/ClassIntel?label=ClassIntel&color=82dfcc&labelColor=192139&style=flat-square)](https://github.com/deveshsingh641/ClassIntel/commits) [![ResumeRoast last commit](https://img.shields.io/github/last-commit/deveshsingh641/ResumeRoast?label=ResumeRoast&color=82dfcc&labelColor=192139&style=flat-square)](https://github.com/deveshsingh641/ResumeRoast/commits) [![Gen_AI_Project last commit](https://img.shields.io/github/last-commit/deveshsingh641/Gen_AI_Project?label=Gen_AI_Project&color=82dfcc&labelColor=192139&style=flat-square)](https://github.com/deveshsingh641/Gen_AI_Project/commits)
+<img width="150" src="https://skillicons.dev/icons?i=ts,react,tailwind,nextjs" alt="Frontend — TypeScript, React, Tailwind CSS, Next.js">　<img width="150" src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" alt="Backend — Node.js, Express, Python, FastAPI">　<img width="110" src="https://skillicons.dev/icons?i=mongodb,mysql,git" alt="Data and tools — MongoDB, MySQL, Git">
+
+### After hours
+
+Byte’s nightly visitor follows my GitHub contributions.
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake-dark.svg"/>
@@ -85,5 +107,12 @@ Latest commits　[![ClassIntel last commit](https://img.shields.io/github/last-c
     <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake.svg"/>
   </picture>
 
+<details>
+<summary><b>GitHub activity</b> · Latest commits, stats and languages</summary>
+
+Latest commits　[![ClassIntel last commit](https://img.shields.io/github/last-commit/deveshsingh641/ClassIntel?label=ClassIntel&color=82dfcc&labelColor=192139&style=flat-square)](https://github.com/deveshsingh641/ClassIntel/commits) [![ResumeRoast last commit](https://img.shields.io/github/last-commit/deveshsingh641/ResumeRoast?label=ResumeRoast&color=82dfcc&labelColor=192139&style=flat-square)](https://github.com/deveshsingh641/ResumeRoast/commits) [![Gen_AI_Project last commit](https://img.shields.io/github/last-commit/deveshsingh641/Gen_AI_Project?label=Gen_AI_Project&color=82dfcc&labelColor=192139&style=flat-square)](https://github.com/deveshsingh641/Gen_AI_Project/commits)
+
 <img alt="GitHub statistics" width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=deveshsingh641&theme=tokyonight"/>
 <img alt="Repositories by language" width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deveshsingh641&theme=tokyonight"/>
+
+</details>
