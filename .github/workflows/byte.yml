@@ -2,11 +2,14 @@ name: Byte profile
 on:
   workflow_dispatch:
   schedule:
+    # IST 00:00, 06:00, 12:00 and 18:00, plus a catch-up 20 minutes later.
     - cron: '30 0,6,12,18 * * *'
+    - cron: '50 0,6,12,18 * * *'
   push:
     branches: [main]
     paths:
       - '.github/workflows/byte.yml'
+      - 'assets/byte/*.svg'
       - 'scripts/byte.py'
       - 'scripts/evolution.py'
       - 'scripts/check_links.py'
@@ -36,6 +39,7 @@ jobs:
           git push origin HEAD:main
 
   links:
+    if: github.event_name != 'schedule' || github.event.schedule != '50 0,6,12,18 * * *'
     permissions:
       contents: read
     runs-on: ubuntu-latest

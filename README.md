@@ -1,5 +1,5 @@
 <!-- scene -->
-<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/today.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at midnight (IST)">
+<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/today.svg?v=morning-0c655cffd77a" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at morning (IST)">
 <!-- /scene -->
 
 I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build apps that help people make sense of lecture feedback, farm data and résumés.
@@ -150,5 +150,6 @@ Byte’s nightly visitor follows my GitHub contributions.
 </details>
 
 [![Byte waves goodbye](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/bye.svg)](https://www.deveshdev.live/)
+
 
 

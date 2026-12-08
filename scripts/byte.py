@@ -1,5 +1,6 @@
 """Refresh only the marked sections of the profile. All times are IST."""
 from datetime import date, datetime, timedelta, timezone
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -34,10 +35,10 @@ def latest(repo):
         return json.load(response)
 
 
-def refresh(text, now, fetch=latest):
+def refresh(text, now, fetch=latest, version=""):
     now = now.astimezone(IST)
     scene = SCENES[now.hour // 6]
-    text = section(text, 'scene', f'<img width="100%" src="{ROOT}today.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at {scene} (IST)">')
+    text = section(text, 'scene', f'<img width="100%" src="{ROOT}today.svg?v={scene}-{version}" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at {scene} (IST)">')
     week = (now.date() - date(2026, 12, 7)).days // 7
     question, code, hint, fix = PUZZLES[week % len(PUZZLES)]
     text = section(text, 'puzzle', f"""<details>
@@ -84,4 +85,6 @@ if __name__ == '__main__':
     from evolution import render
     now = datetime.now(IST)
     render(now)
-    path.write_text(refresh(path.read_text(encoding='utf-8'), now), encoding='utf-8')
+    image = Path('assets/byte/today.svg').read_bytes()
+    version = hashlib.sha256(image).hexdigest()[:12]
+    path.write_text(refresh(path.read_text(encoding='utf-8'), now, version=version), encoding='utf-8')
