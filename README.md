@@ -142,7 +142,7 @@ Byte keeps each upgrade once earned.
 ### Latest public commits
 
 <!-- activity -->
-- 08 Dec 2026 · **[ClassIntel](https://github.com/deveshsingh641/ClassIntel/commit/b99f7b006452798d1fe2dda074355ff2b497f0c7)** · `fix: synchronize cross-role queries, feedback threads, and doubt…`
+- 09 Dec 2026 · **[ClassIntel](https://github.com/deveshsingh641/ClassIntel/commit/031c336a0ea2aa5ecc45fa22d4074c7aaef92f83)** · `feat: add security hardening, persistent JTI/reset, WebSockets, TF-IDF RAG…`
 - 08 Dec 2026 · **[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project/commit/568c5833c1091b34f18de4ae2565b80eea79b104)** · `Document Arena360 AI with an animated example and project guide`
 - 08 Dec 2026 · **[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast/commit/453872be56965e9fdd7bbe9f75004169c3c461dd)** · `Document ResumeRoast with an animated example and project guide`
 <!-- /activity -->
