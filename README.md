@@ -121,7 +121,7 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
 
 ### Tech stack
 
-<img width="150" src="https://skillicons.dev/icons?i=ts,react,tailwind,nextjs" alt="Frontend — TypeScript, React, Tailwind CSS, Next.js">　<img width="150" src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" alt="Backend — Node.js, Express, Python, FastAPI">　<img width="110" src="https://skillicons.dev/icons?i=mongodb,mysql,git" alt="Data and tools — MongoDB, MySQL, Git">
+<img width="150" src="https://skillicons.dev/icons?i=ts,react,tailwind,nextjs&amp;theme=dark" alt="Frontend — TypeScript, React, Tailwind CSS, Next.js">　<img width="150" src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi&amp;theme=dark" alt="Backend — Node.js, Express, Python, FastAPI">　<img width="110" src="https://skillicons.dev/icons?i=mongodb,mysql,git&amp;theme=dark" alt="Data and tools — MongoDB, MySQL, Git">
 
 [Deployment and link checks](https://github.com/deveshsingh641/deveshsingh641/actions/workflows/byte.yml)
 
@@ -139,11 +139,7 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
 
 Byte’s nightly visitor follows my GitHub contributions.
 
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake.svg"/>
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake.svg"/>
-  </picture>
+<img width="100%" alt="GitHub contribution snake" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake-dark.svg">
 
 <details>
 <summary><b>GitHub activity</b> · Stats and languages</summary>
