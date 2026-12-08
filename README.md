@@ -1,7 +1,7 @@
 <!-- scene -->
-<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/today.svg?v=afternoon-1a0889d2a9b4" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at afternoon (IST)">
+<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/today.svg?v=afternoon-ff4fe9c3f5a6" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at afternoon (IST)">
 
-<sub>Afternoon · Scene refreshed 08 Dec 2026, 04:02 PM IST</sub>
+<sub>Afternoon · Scene refreshed 08 Dec 2026, 04:03 PM IST</sub>
 <!-- /scene -->
 
 I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build apps that help people make sense of lecture feedback, farm data and résumés.
@@ -152,9 +152,9 @@ Morning starts at 6 am, afternoon at noon, evening at 6 pm and midnight at 12 am
 ### Latest public commits
 
 <!-- activity -->
+- 08 Dec 2026 · **[ClassIntel](https://github.com/deveshsingh641/ClassIntel/commit/8a0bcb1ee1201d20d32492001499660f2156325f)** · `Merge origin/main and finalize clean README.md`
 - 08 Dec 2026 · **[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project/commit/568c5833c1091b34f18de4ae2565b80eea79b104)** · `Document Arena360 AI with an animated example and project guide`
 - 08 Dec 2026 · **[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast/commit/453872be56965e9fdd7bbe9f75004169c3c461dd)** · `Document ResumeRoast with an animated example and project guide`
-- 08 Dec 2026 · **[ClassIntel](https://github.com/deveshsingh641/ClassIntel/commit/53a266f3ca614663cb16bf3f755fff0dcfce6718)** · `Document ClassIntel with an animated example and project guide`
 <!-- /activity -->
 
 <img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
