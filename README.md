@@ -1,5 +1,7 @@
 <!-- scene -->
 <img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/today.svg?v=morning-65a77d625547" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at morning (IST)">
+
+<sub>Morning · Scene refreshed 08 Dec 2026, 11:11 AM IST</sub>
 <!-- /scene -->
 
 I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build apps that help people make sense of lecture feedback, farm data and résumés.
