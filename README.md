@@ -1,5 +1,5 @@
 <!-- scene -->
-<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/today.svg?v=afternoon-ff4fe9c3f5a6" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at afternoon (IST)">
+<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/afternoon-ff4fe9c3f5a6.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at afternoon (IST)">
 
 <sub>Afternoon · Scene refreshed 08 Dec 2026, 04:03 PM IST</sub>
 <!-- /scene -->

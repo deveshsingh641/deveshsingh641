@@ -36,7 +36,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
       - name: Publish changed sections
         run: |
-          git add README.md assets/byte/today.svg assets/byte/unlocked.json
+          git add -A -- assets/byte/renders README.md assets/byte/today.svg assets/byte/unlocked.json
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

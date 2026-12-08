@@ -39,7 +39,7 @@ def latest(repo):
 def refresh(text, now, fetch=latest, version=""):
     now = now.astimezone(IST)
     scene = SCENES[now.hour // 6]
-    text = section(text, 'scene', f'<img width="100%" src="{ROOT}today.svg?v={scene}-{version}" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at {scene} (IST)">\n\n<sub>{scene.title()} · Scene refreshed {now:%d %b %Y, %I:%M %p} IST</sub>')
+    text = section(text, 'scene', f'<img width="100%" src="{ROOT}renders/{scene}-{version}.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at {scene} (IST)">\n\n<sub>{scene.title()} · Scene refreshed {now:%d %b %Y, %I:%M %p} IST</sub>')
     gear = [('keyboard', 'Mechanical keyboard', '500 contributions in a year'),
             ('monitors', 'Dual monitors', '1,000 contributions in a year'),
             ('collar', 'Gold collar', '100 stars across original public repos'),
@@ -111,7 +111,9 @@ def scene_current(now, text, image):
     scene = SCENES[local.hour // 6]
     version = hashlib.sha256(image).hexdigest()[:12]
     header = text.partition('<!-- /scene -->')[0]
-    return (f'today.svg?v={scene}-{version}' in header
+    published = Path('assets/byte/renders') / f'{scene}-{version}.svg'
+    return (published.is_file() and published.read_bytes() == image
+            and f'renders/{scene}-{version}.svg' in header
             and f'Scene refreshed {local:%d %b %Y},' in header
             and f'INDIA  /  {scene.upper()}'.encode() in image)
 
@@ -128,6 +130,13 @@ if __name__ == '__main__':
     render(now)
     image = Path('assets/byte/today.svg').read_bytes()
     version = hashlib.sha256(image).hexdigest()[:12]
+    folder = target.parent / 'renders'
+    folder.mkdir(exist_ok=True)
+    current = folder / f'{SCENES[now.hour // 6]}-{version}.svg'
+    current.write_bytes(image)
+    for old in folder.glob('*.svg'):
+        if old != current and re.fullmatch(r'(midnight|morning|afternoon|evening)-[0-9a-f]{12}\.svg', old.name):
+            old.unlink()
     updated = refresh(path.read_text(encoding='utf-8'), now, version=version)
     if not scene_current(now, updated, image):
         raise RuntimeError('Scene and README do not match the IST clock')
