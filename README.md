@@ -1,5 +1,5 @@
 <!-- scene -->
-<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/today.svg?v=morning-0c655cffd77a" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at morning (IST)">
+<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/today.svg?v=morning-65a77d625547" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at morning (IST)">
 <!-- /scene -->
 
 I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build apps that help people make sense of lecture feedback, farm data and résumés.
@@ -128,9 +128,9 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
 ### Latest public commits
 
 <!-- activity -->
-- 06 Dec 2026 · **[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast/commit/16116c21a83aeff5c597affd6b3a81a997f24bab)** · `fix(full-audit): resolve database, backend service/router, and frontend…`
-- 17 Aug 2026 · **[ClassIntel](https://github.com/deveshsingh641/ClassIntel/commit/66d2aaf680072d23e7fdd1a4da4bf5fdea73cd9d)** · `fix: non-blocking startup and instant health checks`
-- 10 Jul 2026 · **[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project/commit/2ad2041e43d6a3f4ee8e498c772d5ec612c244ed)** · `security: pass api key in x-goog-api-key header and escape innerHTML…`
+- 08 Dec 2026 · **[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project/commit/568c5833c1091b34f18de4ae2565b80eea79b104)** · `Document Arena360 AI with an animated example and project guide`
+- 08 Dec 2026 · **[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast/commit/453872be56965e9fdd7bbe9f75004169c3c461dd)** · `Document ResumeRoast with an animated example and project guide`
+- 08 Dec 2026 · **[ClassIntel](https://github.com/deveshsingh641/ClassIntel/commit/53a266f3ca614663cb16bf3f755fff0dcfce6718)** · `Document ClassIntel with an animated example and project guide`
 <!-- /activity -->
 
 <img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
