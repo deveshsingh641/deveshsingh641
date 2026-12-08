@@ -2,9 +2,13 @@ name: Byte profile
 on:
   workflow_dispatch:
   schedule:
-    # IST 00:00, 06:00, 12:00 and 18:00, plus a catch-up 20 minutes later.
+    # Exact IST boundaries plus recovery checks throughout every hour.
     - cron: '30 0,6,12,18 * * *'
-    - cron: '50 0,6,12,18 * * *'
+    - cron: '7,22,37,52 * * * *'
+  workflow_run:
+    workflows: ['Generate Snake']
+    types: [completed]
+    branches: [main]
   push:
     branches: [main]
     paths:
@@ -26,7 +30,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - run: python3 scripts/byte.py
+      - name: Refresh only when needed
+        run: python3 scripts/byte.py
         env:
           GH_TOKEN: ${{ github.token }}
       - name: Publish changed sections
@@ -39,7 +44,7 @@ jobs:
           git push origin HEAD:main
 
   links:
-    if: github.event_name != 'schedule' || github.event.schedule != '50 0,6,12,18 * * *'
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event.schedule == '30 0,6,12,18 * * *'
     permissions:
       contents: read
     runs-on: ubuntu-latest

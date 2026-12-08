@@ -1,7 +1,7 @@
 <!-- scene -->
-<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/today.svg?v=morning-65a77d625547" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at morning (IST)">
+<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/today.svg?v=afternoon-1a0889d2a9b4" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at afternoon (IST)">
 
-<sub>Morning · Scene refreshed 08 Dec 2026, 11:11 AM IST</sub>
+<sub>Afternoon · Scene refreshed 08 Dec 2026, 04:02 PM IST</sub>
 <!-- /scene -->
 
 I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build apps that help people make sense of lecture feedback, farm data and résumés.
@@ -174,6 +174,7 @@ Morning starts at 6 am, afternoon at noon, evening at 6 pm and midnight at 12 am
 [Back to projects](#selected-projects) · [Check automation](https://github.com/deveshsingh641/deveshsingh641/actions/workflows/byte.yml)
 
 [![Byte waves goodbye](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/bye.svg)](https://www.deveshdev.live/)
+
 
 
 

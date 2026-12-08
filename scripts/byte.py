@@ -1,5 +1,6 @@
 """Refresh only the marked sections of the profile. All times are IST."""
 from datetime import date, datetime, timedelta, timezone
+import os
 import hashlib
 import json
 from pathlib import Path
@@ -105,11 +106,29 @@ def refresh(text, now, fetch=latest, version=""):
     return section(text, 'activity', '\n'.join(row for _, row in sorted(updates, reverse=True)))
 
 
+def scene_current(now, text, image):
+    local = now.astimezone(IST)
+    scene = SCENES[local.hour // 6]
+    version = hashlib.sha256(image).hexdigest()[:12]
+    header = text.partition('<!-- /scene -->')[0]
+    return (f'today.svg?v={scene}-{version}' in header
+            and f'Scene refreshed {local:%d %b %Y},' in header
+            and f'INDIA  /  {scene.upper()}'.encode() in image)
+
+
 if __name__ == '__main__':
     path = Path('README.md')
     from evolution import render
     now = datetime.now(IST)
+    target = Path('assets/byte/today.svg')
+    if os.getenv('GITHUB_EVENT_NAME') in ('schedule', 'workflow_run'):
+        if target.exists() and scene_current(now, path.read_text(encoding='utf-8'), target.read_bytes()):
+            print('Current IST scene already published')
+            raise SystemExit(0)
     render(now)
     image = Path('assets/byte/today.svg').read_bytes()
     version = hashlib.sha256(image).hexdigest()[:12]
-    path.write_text(refresh(path.read_text(encoding='utf-8'), now, version=version), encoding='utf-8')
+    updated = refresh(path.read_text(encoding='utf-8'), now, version=version)
+    if not scene_current(now, updated, image):
+        raise RuntimeError('Scene and README do not match the IST clock')
+    path.write_text(updated, encoding='utf-8')
