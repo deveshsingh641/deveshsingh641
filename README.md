@@ -1,7 +1,5 @@
 <!-- scene -->
-<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/afternoon-ff4fe9c3f5a6.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at afternoon (IST)">
-
-<sub>Afternoon · Scene refreshed 08 Dec 2026, 04:05 PM IST</sub>
+<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/rooftop.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte coding on the rooftop">
 <!-- /scene -->
 
 I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build apps that help people make sense of lecture feedback, farm data and résumés.
@@ -139,15 +137,7 @@ Byte keeps each upgrade once earned.
 </details>
 <!-- /inventory -->
 
-<details>
-<summary>Explore all four scenes · Indian Standard Time</summary>
-
-<a href="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/morning.svg"><img width="49%" alt="morning rooftop" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/morning.svg"></a> <a href="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/afternoon.svg"><img width="49%" alt="afternoon rooftop" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/afternoon.svg"></a>
- <a href="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/evening.svg"><img width="49%" alt="evening rooftop" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/evening.svg"></a> <a href="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/midnight.svg"><img width="49%" alt="midnight rooftop" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/midnight.svg"></a>
-
-Morning starts at 6 am, afternoon at noon, evening at 6 pm and midnight at 12 am. The header adds seasonal details and [New Delhi weather](https://open-meteo.com/) when available.
-
-</details>
+<sub>Weather data from [Open-Meteo](https://open-meteo.com/).</sub>
 
 ### Latest public commits
 

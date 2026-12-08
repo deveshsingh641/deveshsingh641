@@ -103,7 +103,7 @@ def render(now):
     except Exception as exc:
         code = None
         print('::warning::Using seasonal scene only', type(exc).__name__)
-    name = ('midnight', 'morning', 'afternoon', 'evening')[now.hour // 6]
+    name = 'rooftop'
     source = (BASE / (name+'.svg')).read_text()
     (BASE / 'today.svg').write_text(decorate(source, now, code, earned))
     print('Scene', name, 'weather code', code, 'unlocks', earned)
