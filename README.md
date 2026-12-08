@@ -6,6 +6,90 @@ I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027
 
 🟢 **Open to internships and full-time roles**　·　[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/) · [Email](mailto:deveshsingh20666@gmail.com) · [X](https://x.com/harshhere_666)
 
+[Projects](#selected-projects)　·　[Tech stack](#tech-stack)　·　[Byte’s rooftop](#rooftop)　·　[Activity](#latest-public-commits)
+
+<img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
+
+### Selected projects
+
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/0.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ClassIntel](https://github.com/deveshsingh641/ClassIntel)** — Ask questions about lecture feedback and explore sentiment trends. [Demo](https://lecture-feedback-system.vercel.app)
+
+<details>
+<summary>Preview · How does a question become an answer?</summary>
+
+[![ClassIntel workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/ClassIntel.svg)](https://lecture-feedback-system.vercel.app)
+
+
+ClassIntel retrieves relevant student comments before generating an answer. That gives instructors two ways to explore a course. They can scan sentiment trends across lectures or ask a specific question about the feedback.
+
+`React` `TypeScript` `Express` `MongoDB` `RAG`
+
+</details>
+
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/1.svg" width="23" align="absmiddle" alt=""> &nbsp;**[AgriSense](https://www.deveshdev.live/?project=agrisense)** · Team project — Map weather, soil and crop data together.
+
+<details>
+<summary>Preview · What went into the map?</summary>
+
+[![AgriSense workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/AgriSense.svg)](https://www.deveshdev.live/?project=agrisense)
+
+
+As the team's full-stack lead, I worked on bringing six data sources into one interface. Weather, soil, satellite imagery, terrain, crop records and spatial boundaries give users different views of the same area.
+
+`React` `Node.js` `MongoDB` `GIS` `LightGBM`
+
+</details>
+
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/2.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast)** — Get feedback on a résumé and compare drafts. [Demo](https://resume-roast-lemon.vercel.app)
+
+<details>
+<summary>Preview · How do different file formats reach the same reviewer?</summary>
+
+[![ResumeRoast workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/ResumeRoast.svg)](https://resume-roast-lemon.vercel.app)
+
+
+The FastAPI backend uses separate readers for PDFs and Word documents. Once the readers extract the text, Gemini reviews it for issues such as unsupported claims and overused phrases. The React interface presents the feedback and lets users compare drafts.
+
+`React` `FastAPI` `Python` `Gemini`
+
+</details>
+
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/3.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Portfolio](https://www.deveshdev.live/)** — Explore my work in an interactive Three.js site.
+
+<details>
+<summary>Preview · How are the 3D scenes built?</summary>
+
+[![Portfolio workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/Portfolio.svg)](https://www.deveshdev.live/)
+
+
+React Three Fiber brings Three.js scenes into the React component tree. Framer Motion handles interface transitions, while Lenis controls smooth scrolling.
+
+`TypeScript` `Three.js` `React Three Fiber` `Tailwind CSS`
+
+</details>
+
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/4.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project)** — Try Arena360 AI’s stadium assistant. [Demo](https://gen-ai-project-beryl.vercel.app)
+
+<details>
+<summary>Preview · What happens without an API key?</summary>
+
+[![Arena360 AI workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/Arena360-AI.svg)](https://gen-ai-project-beryl.vercel.app)
+
+
+Arena360 AI requests structured responses from Gemini when a key is configured. Without one, a local keyword matcher handles familiar questions. This keeps the demo usable with a narrower range of answers.
+
+`JavaScript` `Gemini API` `JSON`
+
+</details>
+
+### Tech stack
+
+<img width="150" src="https://skillicons.dev/icons?i=ts,react,tailwind,nextjs&amp;theme=dark" alt="Frontend — TypeScript, React, Tailwind CSS, Next.js">　<img width="150" src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi&amp;theme=dark" alt="Backend — Node.js, Express, Python, FastAPI">　<img width="110" src="https://skillicons.dev/icons?i=mongodb,mysql,git&amp;theme=dark" alt="Data and tools — MongoDB, MySQL, Git">
+
+<img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
+
+### Rooftop
+
 <!-- puzzle -->
 <details>
 <summary>🐾 <b>Byte’s weekly bug</b> · Why does the slowest build come first?</summary>
@@ -13,6 +97,13 @@ I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027
 ~~~js
 [2, 10, 3].sort()
 ~~~
+
+<details>
+<summary>Get a hint</summary>
+
+Compare the values as strings.
+
+</details>
 
 <details>
 <summary>Reveal the fix</summary>
@@ -29,101 +120,32 @@ The default order is lexicographic. Compare numbers directly.
 </details>
 <!-- /puzzle -->
 
-<img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
-
+<!-- inventory -->
 <details>
-<summary>How Byte evolves · weather and unlocks</summary>
+<summary>Byte’s gear · 2 of 5 unlocked</summary>
 
-The rooftop follows IST and uses [Open-Meteo](https://open-meteo.com/) weather for New Delhi, refreshed about every six hours. Look for winter lights, spring petals, monsoon leaves and autumn colours.
+| Gear | Milestone | Status |
+|---|---|---|
+| Mechanical keyboard | 500 contributions in a year | ✅ Earned |
+| Dual monitors | 1,000 contributions in a year | ✅ Earned |
+| Gold collar | 100 stars across original public repos | Locked |
+| Developer hoodie | 100 followers | Locked |
+| Robot companion | 50 merged pull requests | Locked |
 
-Byte keeps every upgrade once earned. The first 100 stars across original public repos unlock a gold collar. At 500 and 1,000 contributions in the past year, a keyboard and dual monitors appear. A hoodie arrives at 100 followers and a robot joins at 50 merged pull requests.
+Byte keeps each upgrade once earned.
 
 </details>
-
-### Selected projects
-
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/0.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ClassIntel](https://github.com/deveshsingh641/ClassIntel)** — Ask questions about lecture feedback and explore sentiment trends. [Demo](https://lecture-feedback-system.vercel.app)
-
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/1.svg" width="23" align="absmiddle" alt=""> &nbsp;**[AgriSense](https://www.deveshdev.live/?project=agrisense)** · Team project — Map weather, soil and crop data together.
-
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/2.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast)** — Get feedback on a résumé and compare drafts. [Demo](https://resume-roast-lemon.vercel.app)
-
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/3.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Portfolio](https://www.deveshdev.live/)** — Explore my work in an interactive Three.js site.
-
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/4.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project)** — Try Arena360 AI’s stadium assistant. [Demo](https://gen-ai-project-beryl.vercel.app)
+<!-- /inventory -->
 
 <details>
-<summary><b>Watch five animated walkthroughs</b> · Illustrative examples</summary>
+<summary>Explore all four scenes · Indian Standard Time</summary>
 
-[![ClassIntel workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/ClassIntel.svg)](https://lecture-feedback-system.vercel.app)
+<a href="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/morning.svg"><img width="49%" alt="morning rooftop" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/morning.svg"></a> <a href="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/afternoon.svg"><img width="49%" alt="afternoon rooftop" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/afternoon.svg"></a>
+ <a href="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/evening.svg"><img width="49%" alt="evening rooftop" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/evening.svg"></a> <a href="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/midnight.svg"><img width="49%" alt="midnight rooftop" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/midnight.svg"></a>
 
-[![AgriSense workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/AgriSense.svg)](https://www.deveshdev.live/?project=agrisense)
-
-[![ResumeRoast workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/ResumeRoast.svg)](https://resume-roast-lemon.vercel.app)
-
-[![Portfolio workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/Portfolio.svg)](https://www.deveshdev.live/)
-
-[![Arena360 AI workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/Arena360-AI.svg)](https://gen-ai-project-beryl.vercel.app)
+Morning starts at 6 am, afternoon at noon, evening at 6 pm and midnight at 12 am. The header adds seasonal details and [New Delhi weather](https://open-meteo.com/) when available.
 
 </details>
-
-<details>
-<summary><b>Inside the builds</b> · Design decisions and tech stacks</summary>
-
-<details>
-<summary><b>ClassIntel</b> · How does a question become an answer?</summary>
-
-ClassIntel retrieves relevant student comments before generating an answer. That gives instructors two ways to explore a course. They can scan sentiment trends across lectures or ask a specific question about the feedback.
-
-`React` `TypeScript` `Express` `MongoDB` `RAG`
-
-</details>
-
-<details>
-<summary><b>AgriSense</b> · What went into the map?</summary>
-
-As the team's full-stack lead, I worked on bringing six data sources into one interface. Weather, soil, satellite imagery, terrain, crop records and spatial boundaries give users different views of the same area.
-
-`React` `Node.js` `MongoDB` `GIS` `LightGBM`
-
-</details>
-
-<details>
-<summary><b>ResumeRoast</b> · How do different file formats reach the same reviewer?</summary>
-
-The FastAPI backend uses separate readers for PDFs and Word documents. Once the readers extract the text, Gemini reviews it for issues such as unsupported claims and overused phrases. The React interface presents the feedback and lets users compare drafts.
-
-`React` `FastAPI` `Python` `Gemini`
-
-</details>
-
-<details>
-<summary><b>Portfolio</b> · How are the 3D scenes built?</summary>
-
-React Three Fiber brings Three.js scenes into the React component tree. Framer Motion handles interface transitions, while Lenis controls smooth scrolling.
-
-`TypeScript` `Three.js` `React Three Fiber` `Tailwind CSS`
-
-</details>
-
-<details>
-<summary><b>Gen_AI_Project</b> · What happens without an API key?</summary>
-
-Arena360 AI requests structured responses from Gemini when a key is configured. Without one, a local keyword matcher handles familiar questions. This keeps the demo usable with a narrower range of answers.
-
-`JavaScript` `Gemini API` `JSON`
-
-</details>
-
-</details>
-
-<img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
-
-### Tech stack
-
-<img width="150" src="https://skillicons.dev/icons?i=ts,react,tailwind,nextjs&amp;theme=dark" alt="Frontend — TypeScript, React, Tailwind CSS, Next.js">　<img width="150" src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi&amp;theme=dark" alt="Backend — Node.js, Express, Python, FastAPI">　<img width="110" src="https://skillicons.dev/icons?i=mongodb,mysql,git&amp;theme=dark" alt="Data and tools — MongoDB, MySQL, Git">
-
-[Deployment and link checks](https://github.com/deveshsingh641/deveshsingh641/actions/workflows/byte.yml)
 
 ### Latest public commits
 
@@ -135,9 +157,7 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
 
 <img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
 
-### After hours
-
-Byte’s nightly visitor follows my GitHub contributions.
+### Contributions
 
 <img width="100%" alt="GitHub contribution snake" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/output/github-snake-dark.svg">
 
@@ -149,7 +169,10 @@ Byte’s nightly visitor follows my GitHub contributions.
 
 </details>
 
+[Back to projects](#selected-projects) · [Check automation](https://github.com/deveshsingh641/deveshsingh641/actions/workflows/byte.yml)
+
 [![Byte waves goodbye](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/bye.svg)](https://www.deveshdev.live/)
+
 
 
 

@@ -38,15 +38,40 @@ def latest(repo):
 def refresh(text, now, fetch=latest, version=""):
     now = now.astimezone(IST)
     scene = SCENES[now.hour // 6]
-    text = section(text, 'scene', f'<img width="100%" src="{ROOT}today.svg?v={scene}-{version}" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at {scene} (IST)">')
+    text = section(text, 'scene', f'<img width="100%" src="{ROOT}today.svg?v={scene}-{version}" alt="Devesh Singh · Full-stack developer · Applied AI · Byte at {scene} (IST)">\n\n<sub>{scene.title()} · Scene refreshed {now:%d %b %Y, %I:%M %p} IST</sub>')
+    gear = [('keyboard', 'Mechanical keyboard', '500 contributions in a year'),
+            ('monitors', 'Dual monitors', '1,000 contributions in a year'),
+            ('collar', 'Gold collar', '100 stars across original public repos'),
+            ('hoodie', 'Developer hoodie', '100 followers'),
+            ('robot', 'Robot companion', '50 merged pull requests')]
+    cache = Path('assets/byte/unlocked.json')
+    earned = set(json.loads(cache.read_text())) if cache.exists() else set()
+    rows = [f'| {name} | {goal} | {"✅ Earned" if key in earned else "Locked"} |'
+            for key, name, goal in gear]
+    count = sum(key in earned for key, _, _ in gear)
+    summary = f'<summary>Byte’s gear · {count} of {len(gear)} unlocked</summary>'
+    table = ['<details>', summary, '', '| Gear | Milestone | Status |', '|---|---|---|',
+             *rows, '', 'Byte keeps each upgrade once earned.', '', '</details>']
+    text = section(text, 'inventory', '\n'.join(table))
     week = (now.date() - date(2026, 12, 7)).days // 7
     question, code, hint, fix = PUZZLES[week % len(PUZZLES)]
+    clue = ('Compare the values as strings.', 'What index does the first item have?',
+            'Do both rows reference the same array?', 'Is zero a valid score?',
+            'Does reverse change the original array?', 'What does the callback return?',
+            'What value should the sum start with?', 'Can NaN equal itself?')[week % 8]
     text = section(text, 'puzzle', f"""<details>
 <summary>🐾 <b>Byte’s weekly bug</b> · {question}</summary>
 
 ~~~js
 {code}
 ~~~
+
+<details>
+<summary>Get a hint</summary>
+
+{clue}
+
+</details>
 
 <details>
 <summary>Reveal the fix</summary>
