@@ -1,5 +1,5 @@
 <!-- scene -->
-<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/rooftop.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte coding on the rooftop">
+<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-d51b7c2ec806.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte coding on the rooftop">
 <!-- /scene -->
 
 I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build apps that help people make sense of lecture feedback, farm data and résumés.
@@ -142,7 +142,7 @@ Byte keeps each upgrade once earned.
 ### Latest public commits
 
 <!-- activity -->
-- 08 Dec 2026 · **[ClassIntel](https://github.com/deveshsingh641/ClassIntel/commit/8a0bcb1ee1201d20d32492001499660f2156325f)** · `Merge origin/main and finalize clean README.md`
+- 08 Dec 2026 · **[ClassIntel](https://github.com/deveshsingh641/ClassIntel/commit/b99f7b006452798d1fe2dda074355ff2b497f0c7)** · `fix: synchronize cross-role queries, feedback threads, and doubt…`
 - 08 Dec 2026 · **[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project/commit/568c5833c1091b34f18de4ae2565b80eea79b104)** · `Document Arena360 AI with an animated example and project guide`
 - 08 Dec 2026 · **[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast/commit/453872be56965e9fdd7bbe9f75004169c3c461dd)** · `Document ResumeRoast with an animated example and project guide`
 <!-- /activity -->
