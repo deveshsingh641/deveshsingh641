@@ -92,26 +92,27 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
 
 <!-- puzzle -->
 <details>
-<summary>🐾 <b>Byte’s weekly bug</b> · Why does the slowest build come first?</summary>
+<summary>🐾 <b>Byte’s weekly bug</b> · Why is the first match missing?</summary>
 
 ~~~js
-[2, 10, 3].sort()
+const i = ["cat", "dog"].indexOf("cat");
+if (i) console.log("Found");
 ~~~
 
 <details>
 <summary>Get a hint</summary>
 
-Compare the values as strings.
+What index does the first item have?
 
 </details>
 
 <details>
 <summary>Reveal the fix</summary>
 
-The default order is lexicographic. Compare numbers directly.
+Zero is a valid index. Missing entries return -1.
 
 ~~~js
-[2, 10, 3].sort((a, b) => a - b)
+if (i !== -1) console.log("Found");
 ~~~
 
 <img width="160" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/fixed.svg" alt="Byte says all green!">
