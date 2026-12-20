@@ -92,27 +92,27 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
 
 <!-- puzzle -->
 <details>
-<summary>🐾 <b>Byte’s weekly bug</b> · Why is the first match missing?</summary>
+<summary>🐾 <b>Byte’s weekly bug</b> · Why did both rows change?</summary>
 
 ~~~js
-const i = ["cat", "dog"].indexOf("cat");
-if (i) console.log("Found");
+const rows = Array(2).fill([]);
+rows[0].push(1);
 ~~~
 
 <details>
 <summary>Get a hint</summary>
 
-What index does the first item have?
+Do both rows reference the same array?
 
 </details>
 
 <details>
 <summary>Reveal the fix</summary>
 
-Zero is a valid index. Missing entries return -1.
+Both entries point to one array. Create each row separately.
 
 ~~~js
-if (i !== -1) console.log("Found");
+const rows = Array.from({length: 2}, () => []);
 ~~~
 
 <img width="160" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/fixed.svg" alt="Byte says all green!">
