@@ -1,5 +1,5 @@
 <!-- scene -->
-<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-d51b7c2ec806.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte coding on the rooftop">
+<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-61f3f43b4fbc.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte coding on the rooftop">
 <!-- /scene -->
 
 I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build apps that help people make sense of lecture feedback, farm data and résumés.
@@ -143,7 +143,7 @@ Byte keeps each upgrade once earned.
 ### Latest public commits
 
 <!-- activity -->
-- 12 Dec 2026 · **[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast/commit/4964f9740dee46fd1522318581941e1319309f6f)** · `fix(e2e-crawl): fix stray database.py guards, AuthModal Escape key, and…`
+- 21 Dec 2026 · **[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast/commit/283abf1e55d05a183fe3928b715e41ca8fb14a36)** · `feat(paywall): gate Issue #2+ fixes & Fixed ATS .md behind ₹29 pass with…`
 - 09 Dec 2026 · **[ClassIntel](https://github.com/deveshsingh641/ClassIntel/commit/031c336a0ea2aa5ecc45fa22d4074c7aaef92f83)** · `feat: add security hardening, persistent JTI/reset, WebSockets, TF-IDF RAG…`
 - 08 Dec 2026 · **[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project/commit/568c5833c1091b34f18de4ae2565b80eea79b104)** · `Document Arena360 AI with an animated example and project guide`
 <!-- /activity -->
