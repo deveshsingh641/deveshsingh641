@@ -1,5 +1,5 @@
 <!-- scene -->
-<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-d51b7c2ec806.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte coding on the rooftop">
+<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-61f3f43b4fbc.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte coding on the rooftop">
 <!-- /scene -->
 
 I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build apps that help people make sense of lecture feedback, farm data and résumés.
