@@ -38,6 +38,7 @@ jobs:
           git push origin HEAD:main
 
   links:
+    needs: update
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event.schedule == '30 0,6,12,18 * * *'
     permissions:
       contents: read
@@ -45,5 +46,7 @@ jobs:
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Check public sites and profile links
         run: python3 scripts/check_links.py
