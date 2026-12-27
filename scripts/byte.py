@@ -4,7 +4,6 @@ import hashlib
 import json
 from pathlib import Path
 import re
-from urllib.request import urlopen
 
 IST = timezone(timedelta(hours=5, minutes=30))
 ROOT = 'https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/'
@@ -28,13 +27,7 @@ def section(text, key, body):
     return before + start + '\n' + body + '\n' + end + after
 
 
-def latest(repo):
-    # Anonymous requests cannot expose private repositories.
-    with urlopen(f'https://api.github.com/repos/deveshsingh641/{repo}/commits/HEAD', timeout=12) as response:
-        return json.load(response)
-
-
-def refresh(text, now, fetch=latest, version=""):
+def refresh(text, now, version="", activity=None):
     now = now.astimezone(IST)
     text = section(text, 'scene', f'<img width="100%" src="{ROOT}renders/byte-{version}.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte coding on the rooftop">')
     gear = [('keyboard', 'Mechanical keyboard', '500 contributions in a year'),
@@ -86,8 +79,10 @@ def refresh(text, now, fetch=latest, version=""):
 </details>""")
     updates = []
     try:
+        if not activity:
+            raise ValueError('Missing authenticated activity snapshot')
         for repo in REPOS:
-            data = fetch(repo)
+            data = activity[repo]
             sha = data['sha']
             if not re.fullmatch('[0-9a-f]{40}', sha):
                 raise ValueError('Invalid SHA')
@@ -97,7 +92,7 @@ def refresh(text, now, fetch=latest, version=""):
             if len(title) > 78:
                 title = title[:75].rsplit(' ', 1)[0] + '…'
             updates.append((when, f'- {when:%d %b %Y} · **[{repo}](https://github.com/deveshsingh641/{repo}/commit/{sha})** · ' + chr(96) + title + chr(96)))
-    except (OSError, KeyError, ValueError, IndexError, TypeError) as error:
+    except (KeyError, ValueError, IndexError, TypeError, AttributeError) as error:
         print('::warning::Keeping previous activity snapshot. ' + type(error).__name__)
         return text
     return section(text, 'activity', '\n'.join(row for _, row in sorted(updates, reverse=True)))
@@ -108,7 +103,7 @@ if __name__ == '__main__':
     from evolution import render
     now = datetime.now(IST)
     target = Path('assets/byte/today.svg')
-    render(now)
+    activity = render(now)
     image = Path('assets/byte/today.svg').read_bytes()
     version = hashlib.sha256(image).hexdigest()[:12]
     folder = target.parent / 'renders'
@@ -118,5 +113,5 @@ if __name__ == '__main__':
     for old in folder.glob('*.svg'):
         if old != current and re.fullmatch(r'byte-[0-9a-f]{12}\.svg', old.name):
             old.unlink()
-    updated = refresh(path.read_text(encoding='utf-8'), now, version=version)
+    updated = refresh(path.read_text(encoding='utf-8'), now, version=version, activity=activity)
     path.write_text(updated, encoding='utf-8')

@@ -26,18 +26,44 @@ def request(url, query=None):
 
 
 def metrics():
-    query = """{user(login:"deveshsingh641"){
-      followers{totalCount}
-      pullRequests(states:MERGED){totalCount}
-      contributionsCollection{contributionCalendar{totalContributions}}
-      repositories(first:100,privacy:PUBLIC,ownerAffiliations:[OWNER],isFork:false){
-        nodes{stargazerCount}
+    query = """{
+      user(login:"deveshsingh641"){
+        followers{totalCount}
+        pullRequests(states:MERGED){totalCount}
+        contributionsCollection{contributionCalendar{totalContributions}}
+        repositories(first:100,privacy:PUBLIC,ownerAffiliations:[OWNER],isFork:false){
+          nodes{stargazerCount}
+        }
       }
-    }}"""
-    user = request('https://api.github.com/graphql', query)['data']['user']
+      classIntel: repository(owner:"deveshsingh641",name:"ClassIntel"){
+        defaultBranchRef{target{... on Commit{oid committedDate messageHeadline}}}
+      }
+      resumeRoast: repository(owner:"deveshsingh641",name:"ResumeRoast"){
+        defaultBranchRef{target{... on Commit{oid committedDate messageHeadline}}}
+      }
+      genAIProject: repository(owner:"deveshsingh641",name:"Gen_AI_Project"){
+        defaultBranchRef{target{... on Commit{oid committedDate messageHeadline}}}
+      }
+    }"""
+    response = request('https://api.github.com/graphql', query)['data']
+    user = response['user']
+    activity = {}
+    for name, alias in (('ClassIntel', 'classIntel'), ('ResumeRoast', 'resumeRoast'),
+                        ('Gen_AI_Project', 'genAIProject')):
+        repository = response.get(alias) or {}
+        target = ((repository.get('defaultBranchRef') or {}).get('target') or {})
+        if target:
+            activity[name] = {
+                'sha': target['oid'],
+                'commit': {
+                    'committer': {'date': target['committedDate']},
+                    'message': target['messageHeadline']
+                }
+            }
     return dict(stars=sum(r['stargazerCount'] for r in user['repositories']['nodes']),
                 followers=user['followers']['totalCount'], merged=user['pullRequests']['totalCount'],
-                contributions=user['contributionsCollection']['contributionCalendar']['totalContributions'])
+                contributions=user['contributionsCollection']['contributionCalendar']['totalContributions'],
+                activity=activity)
 
 
 def unlock(previous, counts):
@@ -93,8 +119,11 @@ def decorate(svg, today, code, earned):
 
 def render(now):
     earned = json.loads(CACHE.read_text()) if CACHE.exists() else []
+    activity = {}
     try:
-        earned = unlock(earned, metrics())
+        data = metrics()
+        earned = unlock(earned, data)
+        activity = data.get('activity', {})
     except Exception as exc:
         print('::warning::Milestones unavailable, keeping existing unlocks', type(exc).__name__)
     CACHE.write_text(json.dumps(earned)+'\n')
@@ -106,4 +135,5 @@ def render(now):
     name = 'rooftop'
     source = (BASE / (name+'.svg')).read_text()
     (BASE / 'today.svg').write_text(decorate(source, now, code, earned))
+    return activity
     print('Scene', name, 'weather code', code, 'unlocks', earned)
