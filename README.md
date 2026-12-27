@@ -92,27 +92,27 @@ Arena360 AI requests structured responses from Gemini when a key is configured. 
 
 <!-- puzzle -->
 <details>
-<summary>🐾 <b>Byte’s weekly bug</b> · Why did both rows change?</summary>
+<summary>🐾 <b>Byte’s weekly bug</b> · Why did the zero score become 10?</summary>
 
 ~~~js
-const rows = Array(2).fill([]);
-rows[0].push(1);
+const score = 0;
+console.log(score || 10);
 ~~~
 
 <details>
 <summary>Get a hint</summary>
 
-Do both rows reference the same array?
+Is zero a valid score?
 
 </details>
 
 <details>
 <summary>Reveal the fix</summary>
 
-Both entries point to one array. Create each row separately.
+Zero is falsy. Use a fallback only for null or undefined.
 
 ~~~js
-const rows = Array.from({length: 2}, () => []);
+console.log(score ?? 10);
 ~~~
 
 <img width="160" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/fixed.svg" alt="Byte says all green!">
