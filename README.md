@@ -31,12 +31,12 @@ React · TypeScript · Express · MongoDB · RAG
 
 </details>
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/1.svg" width="23" align="absmiddle" alt=""> &nbsp;**[AgriSense](https://github.com/Harish-kumar12345/Agresense_Plateform)** · Team project — A precision agriculture platform bringing weather, soil and crop data into one map. [Case study](https://www.deveshdev.live/?project=agrisense)
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/1.svg" width="23" align="absmiddle" alt=""> &nbsp;**[AgriSense](https://github.com/Harish-kumar12345/Agresense_Plateform)** · Team project — A precision agriculture platform bringing weather, soil and crop data into one map. [Live demo](https://agresense-plateform.vercel.app/) · [Case study](https://www.deveshdev.live/?project=agrisense)
 
 <details>
 <summary>Preview · What went into the map?</summary>
 
-[![AgriSense workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/AgriSense.svg)](https://www.deveshdev.live/?project=agrisense)
+[![AgriSense workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/AgriSense.svg)](https://agresense-plateform.vercel.app/)
 
 As the team's full-stack lead, I worked on bringing six data sources into one interface. Weather, soil, satellite imagery, terrain, crop records and spatial boundaries give users different views of the same area.
 
