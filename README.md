@@ -1,81 +1,92 @@
 <!-- scene -->
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-61f3f43b4fbc.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-light-61f3f43b4fbc.svg">
 <img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-61f3f43b4fbc.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte coding on the rooftop">
+</picture>
 <!-- /scene -->
 
 I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build full-stack products with reliable APIs, real-time workflows and practical AI features, from classroom analytics to developer-focused tools.
 
 🟢 **Open to internships and full-time roles**　·　[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://in.linkedin.com/in/deveshsingh64) · [Email](mailto:deveshsingh20666@gmail.com) · [X](https://x.com/harshhere_666)
 
-[Projects](#selected-projects)　·　[Experience](#engineering-experience)　·　[Tech stack](#tech-stack)　·　[Byte’s rooftop](#rooftop)　·　[Activity](#latest-public-commits)
+<img src="https://komarev.com/ghpvc/?username=deveshsingh641&style=flat-square&color=6c63ff&label=PROFILE+VIEWS" alt="Profile views">
+
+[Projects](#selected-projects)　·　[Tech stack](#tech-stack)　·　[Byte’s rooftop](#rooftop)　·　[Activity](#latest-public-commits)
 
 <img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
 
 ### Selected projects
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/0.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ClassIntel](https://github.com/deveshsingh641/ClassIntel)** — Manage student feedback, attendance and assessments, and help instructors explore course trends. [Demo](https://lecture-feedback-system.vercel.app)
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/0.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ClassIntel](https://github.com/deveshsingh641/ClassIntel)** — A classroom platform for feedback, attendance, assessments and course insights. [Demo](https://lecture-feedback-system.vercel.app)
 
 <details>
 <summary>Preview · How does a question become an answer?</summary>
 
 [![ClassIntel workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/ClassIntel.svg)](https://lecture-feedback-system.vercel.app)
 
+ClassIntel retrieves relevant student comments before generating an answer. Instructors can scan sentiment trends across lectures or ask a specific question about course feedback.
 
-ClassIntel retrieves relevant student comments before generating an answer. That gives instructors two ways to explore a course. They can scan sentiment trends across lectures or ask a specific question about the feedback.
-
-`React` `TypeScript` `Express` `MongoDB` `RAG`
+React · TypeScript · Express · MongoDB · RAG
 
 </details>
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/1.svg" width="23" align="absmiddle" alt=""> &nbsp;**[AgriSense](https://github.com/Harish-kumar12345/Agresense_Plateform)** · Team project — Bring weather, soil and crop data into one map. [Case study](https://www.deveshdev.live/?project=agrisense)
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/1.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Sutra](https://github.com/deveshsingh641/Sutra)** — A local-first startup discovery and founder outreach workspace. [Live demo](https://sutra-weld.vercel.app)
 
 <details>
-<summary>Preview · What went into the map?</summary>
+<summary>Preview · How does Sutra keep outreach grounded?</summary>
 
-[![AgriSense workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/AgriSense.svg)](https://www.deveshdev.live/?project=agrisense)
+Sutra separates real and demo workspaces, extracts résumé facts for confirmation, ranks 44 founder records across 38 Indian startups, and prepares evidence-based outreach drafts. It also includes MX, SPF and DMARC checks.
 
-
-As the team's full-stack lead, I worked on bringing six data sources into one interface. Weather, soil, satellite imagery, terrain, crop records and spatial boundaries give users different views of the same area.
-
-`React` `Node.js` `MongoDB` `GIS` `LightGBM`
+Next.js · React · TypeScript · Tailwind CSS · Node.js
 
 </details>
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/2.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast)** — Review PDF/DOCX résumés, get AI feedback, compare drafts and match a job description. [Demo](https://resume-roast-lemon.vercel.app)
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/2.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast)** — Review PDF/DOCX résumés, compare drafts and check fit against a job description. [Demo](https://resume-roast-lemon.vercel.app)
 
 <details>
 <summary>Preview · How do different file formats reach the same reviewer?</summary>
 
 [![ResumeRoast workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/ResumeRoast.svg)](https://resume-roast-lemon.vercel.app)
 
+The FastAPI backend reads PDF and Word documents, then uses Gemini to review claims, wording and role fit. The React interface presents feedback and lets users compare drafts.
 
-The FastAPI backend uses separate readers for PDFs and Word documents. Once the readers extract the text, Gemini reviews it for issues such as unsupported claims and overused phrases. The React interface presents the feedback and lets users compare drafts.
-
-`React` `FastAPI` `Python` `Gemini`
+React · FastAPI · Python · Gemini
 
 </details>
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/3.svg" width="23" align="absmiddle" alt=""> &nbsp;**[TaskFlow](https://github.com/deveshsingh641/TaskFlow)** — A real-time task manager with Kanban, list, timeline and productivity views.
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/3.svg" width="23" align="absmiddle" alt=""> &nbsp;**[AgriSense](https://github.com/Harish-kumar12345/Agresense_Plateform)** · Team project — Bring weather, soil and crop data into one map. [Case study](https://www.deveshdev.live/?project=agrisense)
+
+<details>
+<summary>Preview · What went into the map?</summary>
+
+[![AgriSense workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/AgriSense.svg)](https://www.deveshdev.live/?project=agrisense)
+
+As the team's full-stack lead, I worked on bringing six data sources into one interface. Weather, soil, satellite imagery, terrain, crop records and spatial boundaries give users different views of the same area.
+
+React · Node.js · MongoDB · GIS · LightGBM
+
+</details>
+
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/4.svg" width="23" align="absmiddle" alt=""> &nbsp;**[TaskFlow](https://github.com/deveshsingh641/TaskFlow)** — A real-time task manager with Kanban, list, timeline and productivity views.
 
 <details>
 <summary>Preview · How do updates reach every open tab?</summary>
 
 [![TaskFlow architecture](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/TaskFlow.svg)](https://github.com/deveshsingh641/TaskFlow)
 
-`React` `Node.js` `Express` `SQLite` `WebSockets`
+React · Node.js · Express · SQLite · WebSockets
 
 </details>
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/4.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Cosmic Portfolio](https://www.deveshdev.live/)** — Explore my work in an interactive 3D site.
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/0.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Dxora](https://github.com/deveshsingh641/Dxora)** — A FastAPI service that broadcasts one validated message across six platforms in parallel.
 
 <details>
-<summary>Preview · How are the 3D scenes built?</summary>
+<summary>Preview · How does one failed platform affect the others?</summary>
 
-[![Portfolio workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/Portfolio.svg)](https://www.deveshdev.live/)
+Dxora validates the incoming message, then runs independent platform integrations for Telegram, Discord, Mastodon, Bluesky, Hugging Face and Dev.to. A failure in one integration does not block the others.
 
-
-React Three Fiber brings Three.js scenes into the React component tree. Framer Motion handles interface transitions, while Lenis controls smooth scrolling.
-
-`TypeScript` `Three.js` `React Three Fiber` `Tailwind CSS`
+Python · FastAPI · Pydantic · Async APIs
 
 </details>
 
@@ -87,16 +98,6 @@ React Three Fiber brings Three.js scenes into the React component tree. Framer M
 - **[Arena360 AI](https://github.com/deveshsingh641/Gen_AI_Project)** — A stadium operations dashboard and multilingual fan assistant with a Gemini integration and local fallback. [Demo](https://gen-ai-project-beryl.vercel.app)
 
 </details>
-
-### Engineering experience
-
-**Full-Stack Development Intern · Thiranex** | Aug–Sep 2026
-
-Worked on a MERN e-commerce platform, building REST APIs, authentication and role-based workflows.
-
-| **79%** | **36/36** | **300+** |
-|---|---|---|
-| Lower MongoDB query latency (180 ms → 38 ms) | Automated tests passing | DSA problems solved |
 
 ### Tech stack
 
