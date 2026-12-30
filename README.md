@@ -18,7 +18,7 @@ I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027
 
 ### Selected projects
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/0.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ClassIntel](https://github.com/deveshsingh641/ClassIntel)** — A classroom platform for feedback, attendance, assessments and course insights. [Demo](https://lecture-feedback-system.vercel.app)
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/0.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ClassIntel](https://github.com/deveshsingh641/ClassIntel)** — A classroom platform for anonymous feedback, attendance, assessments and course insights. [Live demo](https://lecture-feedback-system.vercel.app)
 
 <details>
 <summary>Preview · How does a question become an answer?</summary>
@@ -31,31 +31,7 @@ React · TypeScript · Express · MongoDB · RAG
 
 </details>
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/1.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Sutra](https://github.com/deveshsingh641/Sutra)** — A local-first startup discovery and founder outreach workspace. [Live demo](https://sutra-weld.vercel.app)
-
-<details>
-<summary>Preview · How does Sutra keep outreach grounded?</summary>
-
-Sutra separates real and demo workspaces, extracts résumé facts for confirmation, ranks 44 founder records across 38 Indian startups, and prepares evidence-based outreach drafts. It also includes MX, SPF and DMARC checks.
-
-Next.js · React · TypeScript · Tailwind CSS · Node.js
-
-</details>
-
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/2.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast)** — Review PDF/DOCX résumés, compare drafts and check fit against a job description. [Demo](https://resume-roast-lemon.vercel.app)
-
-<details>
-<summary>Preview · How do different file formats reach the same reviewer?</summary>
-
-[![ResumeRoast workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/ResumeRoast.svg)](https://resume-roast-lemon.vercel.app)
-
-The FastAPI backend reads PDF and Word documents, then uses Gemini to review claims, wording and role fit. The React interface presents feedback and lets users compare drafts.
-
-React · FastAPI · Python · Gemini
-
-</details>
-
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/3.svg" width="23" align="absmiddle" alt=""> &nbsp;**[AgriSense](https://github.com/Harish-kumar12345/Agresense_Plateform)** · Team project — Bring weather, soil and crop data into one map. [Case study](https://www.deveshdev.live/?project=agrisense)
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/1.svg" width="23" align="absmiddle" alt=""> &nbsp;**[AgriSense](https://github.com/Harish-kumar12345/Agresense_Plateform)** · Team project — A precision agriculture platform bringing weather, soil and crop data into one map. [Case study](https://www.deveshdev.live/?project=agrisense)
 
 <details>
 <summary>Preview · What went into the map?</summary>
@@ -68,33 +44,36 @@ React · Node.js · MongoDB · GIS · LightGBM
 
 </details>
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/4.svg" width="23" align="absmiddle" alt=""> &nbsp;**[TaskFlow](https://github.com/deveshsingh641/TaskFlow)** — A real-time task manager with Kanban, list, timeline and productivity views.
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/2.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast)** — Review PDF/DOCX résumés, compare drafts and check fit against a job description. [Live demo](https://resume-roast-lemon.vercel.app)
 
 <details>
-<summary>Preview · How do updates reach every open tab?</summary>
+<summary>Preview · How do different file formats reach the same reviewer?</summary>
 
-[![TaskFlow architecture](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/TaskFlow.svg)](https://github.com/deveshsingh641/TaskFlow)
+[![ResumeRoast workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/ResumeRoast.svg)](https://resume-roast-lemon.vercel.app)
 
-React · Node.js · Express · SQLite · WebSockets
+The FastAPI backend reads PDF and Word documents, then uses Gemini to review claims, wording and role fit. The React interface presents feedback and lets users compare drafts.
+
+React · FastAPI · Python · Gemini
 
 </details>
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/0.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Dxora](https://github.com/deveshsingh641/Dxora)** — A FastAPI service that broadcasts one validated message across six platforms in parallel.
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/3.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Portfolio](https://www.deveshdev.live/)** — An interactive 3D portfolio where visitors can explore engineering projects through Three.js scenes and open detailed case studies. [Source code](https://github.com/deveshsingh641/Portfolio_Devesh)
 
 <details>
-<summary>Preview · How does one failed platform affect the others?</summary>
+<summary>Preview · How are the 3D scenes built?</summary>
 
-Dxora validates the incoming message, then runs independent platform integrations for Telegram, Discord, Mastodon, Bluesky, Hugging Face and Dev.to. A failure in one integration does not block the others.
+[![Portfolio workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/Portfolio.svg)](https://www.deveshdev.live/)
 
-Python · FastAPI · Pydantic · Async APIs
+React 18 · TypeScript · Vite · Three.js · React Three Fiber · Framer Motion · Tailwind CSS
 
 </details>
 
 <details>
-<summary>More builds · Recent experiments</summary>
+<summary>More builds · Other experiments</summary>
 
-- **[Sutra](https://github.com/deveshsingh641/Sutra)** — A local-first startup discovery and outreach workspace with résumé parsing, founder matching and email-domain checks. [Live demo](https://sutra-weld.vercel.app)
+- **[Sutra](https://github.com/deveshsingh641/Sutra)** — A local-first startup discovery and founder outreach workspace with résumé parsing, founder matching and email-domain checks. [Live demo](https://sutra-weld.vercel.app)
 - **[Dxora](https://github.com/deveshsingh641/Dxora)** — A FastAPI service that publishes one validated message across six platforms in parallel, with independent failure handling.
+- **[TaskFlow](https://github.com/deveshsingh641/TaskFlow)** — A real-time task manager with Kanban, list, timeline and productivity views.
 - **[Arena360 AI](https://github.com/deveshsingh641/Gen_AI_Project)** — A stadium operations dashboard and multilingual fan assistant with a Gemini integration and local fallback. [Demo](https://gen-ai-project-beryl.vercel.app)
 
 </details>
