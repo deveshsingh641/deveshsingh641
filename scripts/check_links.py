@@ -6,8 +6,8 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 import os, re, sys, time
 
-sites = ["https://lecture-feedback-system.vercel.app","https://www.deveshdev.live/?project=agrisense","https://resume-roast-lemon.vercel.app","https://www.deveshdev.live/","https://gen-ai-project-beryl.vercel.app"]
-hosts = {urlsplit(url).hostname for url in sites} | {'github.com', 'raw.githubusercontent.com', 'skillicons.dev', 'github-profile-summary-cards.vercel.app'}
+sites = ["https://lecture-feedback-system.vercel.app","https://www.deveshdev.live/?project=agrisense","https://resume-roast-lemon.vercel.app","https://www.deveshdev.live/","https://gen-ai-project-beryl.vercel.app","https://sutra-weld.vercel.app"]
+hosts = {urlsplit(url).hostname for url in sites} | {'github.com', 'raw.githubusercontent.com', 'skillicons.dev', 'github-profile-summary-cards.vercel.app', 'in.linkedin.com', 'x.com', 'open-meteo.com'}
 links = set(sites)
 for url in re.findall(r'https://[^"\s)<>]+', Path('README.md').read_text()):
     if urlsplit(url).hostname in hosts:
