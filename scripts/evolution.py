@@ -44,12 +44,27 @@ def metrics():
       genAIProject: repository(owner:"deveshsingh641",name:"Gen_AI_Project"){
         defaultBranchRef{target{... on Commit{oid committedDate messageHeadline}}}
       }
+      sutra: repository(owner:"deveshsingh641",name:"Sutra"){
+        defaultBranchRef{target{... on Commit{oid committedDate messageHeadline}}}
+      }
+      dxora: repository(owner:"deveshsingh641",name:"Dxora"){
+        defaultBranchRef{target{... on Commit{oid committedDate messageHeadline}}}
+      }
+      taskFlow: repository(owner:"deveshsingh641",name:"TaskFlow"){
+        defaultBranchRef{target{... on Commit{oid committedDate messageHeadline}}}
+      }
     }"""
     response = request('https://api.github.com/graphql', query)['data']
     user = response['user']
     activity = {}
-    for name, alias in (('ClassIntel', 'classIntel'), ('ResumeRoast', 'resumeRoast'),
-                        ('Gen_AI_Project', 'genAIProject')):
+    for name, alias in (
+        ('ClassIntel', 'classIntel'),
+        ('ResumeRoast', 'resumeRoast'),
+        ('Sutra', 'sutra'),
+        ('Dxora', 'dxora'),
+        ('Gen_AI_Project', 'genAIProject'),
+        ('TaskFlow', 'taskFlow'),
+    ):
         repository = response.get(alias) or {}
         target = ((repository.get('defaultBranchRef') or {}).get('target') or {})
         if target:
