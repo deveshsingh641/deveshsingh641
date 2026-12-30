@@ -7,7 +7,7 @@ import re
 
 IST = timezone(timedelta(hours=5, minutes=30))
 ROOT = 'https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/'
-REPOS = ('ClassIntel', 'ResumeRoast', 'Gen_AI_Project')
+REPOS = ('ClassIntel', 'ResumeRoast', 'Sutra', 'Dxora', 'Gen_AI_Project', 'TaskFlow')
 PUZZLES = [
     ('Why does the slowest build come first?', '[2, 10, 3].sort()', 'The default order is lexicographic. Compare numbers directly.', '[2, 10, 3].sort((a, b) => a - b)'),
     ('Why is the first match missing?', 'const i = ["cat", "dog"].indexOf("cat");\nif (i) console.log("Found");', 'Zero is a valid index. Missing entries return -1.', 'if (i !== -1) console.log("Found");'),
