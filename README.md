@@ -2,17 +2,17 @@
 <img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-d51b7c2ec806.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte coding on the rooftop">
 <!-- /scene -->
 
-I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build apps that help people make sense of lecture feedback, farm data and résumés.
+I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build full-stack products with reliable APIs, real-time workflows and practical AI features, from classroom analytics to developer-focused tools.
 
-🟢 **Open to internships and full-time roles**　·　[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://linkedin.com/in/devesh-singh-0b234928b/) · [Email](mailto:deveshsingh20666@gmail.com) · [X](https://x.com/harshhere_666)
+🟢 **Open to internships and full-time roles**　·　[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://in.linkedin.com/in/deveshsingh64) · [Email](mailto:deveshsingh20666@gmail.com) · [X](https://x.com/harshhere_666)
 
-[Projects](#selected-projects)　·　[Tech stack](#tech-stack)　·　[Byte’s rooftop](#rooftop)　·　[Activity](#latest-public-commits)
+[Projects](#selected-projects)　·　[Experience](#engineering-experience)　·　[Tech stack](#tech-stack)　·　[Byte’s rooftop](#rooftop)　·　[Activity](#latest-public-commits)
 
 <img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
 
 ### Selected projects
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/0.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ClassIntel](https://github.com/deveshsingh641/ClassIntel)** — Ask questions about lecture feedback and explore sentiment trends. [Demo](https://lecture-feedback-system.vercel.app)
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/0.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ClassIntel](https://github.com/deveshsingh641/ClassIntel)** — Manage student feedback, attendance and assessments, and help instructors explore course trends. [Demo](https://lecture-feedback-system.vercel.app)
 
 <details>
 <summary>Preview · How does a question become an answer?</summary>
@@ -26,7 +26,7 @@ ClassIntel retrieves relevant student comments before generating an answer. That
 
 </details>
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/1.svg" width="23" align="absmiddle" alt=""> &nbsp;**[AgriSense](https://www.deveshdev.live/?project=agrisense)** · Team project — Map weather, soil and crop data together.
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/1.svg" width="23" align="absmiddle" alt=""> &nbsp;**[AgriSense](https://github.com/Harish-kumar12345/Agresense_Plateform)** · Team project — Bring weather, soil and crop data into one map. [Case study](https://www.deveshdev.live/?project=agrisense)
 
 <details>
 <summary>Preview · What went into the map?</summary>
@@ -40,7 +40,7 @@ As the team's full-stack lead, I worked on bringing six data sources into one in
 
 </details>
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/2.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast)** — Get feedback on a résumé and compare drafts. [Demo](https://resume-roast-lemon.vercel.app)
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/2.svg" width="23" align="absmiddle" alt=""> &nbsp;**[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast)** — Review PDF/DOCX résumés, get AI feedback, compare drafts and match a job description. [Demo](https://resume-roast-lemon.vercel.app)
 
 <details>
 <summary>Preview · How do different file formats reach the same reviewer?</summary>
@@ -54,7 +54,18 @@ The FastAPI backend uses separate readers for PDFs and Word documents. Once the 
 
 </details>
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/3.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Portfolio](https://www.deveshdev.live/)** — Explore my work in an interactive Three.js site.
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/3.svg" width="23" align="absmiddle" alt=""> &nbsp;**[TaskFlow](https://github.com/deveshsingh641/TaskFlow)** — A real-time task manager with Kanban, list, timeline and productivity views.
+
+<details>
+<summary>Preview · How do updates reach every open tab?</summary>
+
+[![TaskFlow architecture](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/TaskFlow.svg)](https://github.com/deveshsingh641/TaskFlow)
+
+`React` `Node.js` `Express` `SQLite` `WebSockets`
+
+</details>
+
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/4.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Cosmic Portfolio](https://www.deveshdev.live/)** — Explore my work in an interactive 3D site.
 
 <details>
 <summary>Preview · How are the 3D scenes built?</summary>
@@ -68,23 +79,28 @@ React Three Fiber brings Three.js scenes into the React component tree. Framer M
 
 </details>
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/4.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project)** — Try Arena360 AI’s stadium assistant. [Demo](https://gen-ai-project-beryl.vercel.app)
-
 <details>
-<summary>Preview · What happens without an API key?</summary>
+<summary>More builds · Recent experiments</summary>
 
-[![Arena360 AI workflow](https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/walkthroughs/Arena360-AI.svg)](https://gen-ai-project-beryl.vercel.app)
-
-
-Arena360 AI requests structured responses from Gemini when a key is configured. Without one, a local keyword matcher handles familiar questions. This keeps the demo usable with a narrower range of answers.
-
-`JavaScript` `Gemini API` `JSON`
+- **[Sutra](https://github.com/deveshsingh641/Sutra)** — A local-first startup discovery and outreach workspace with résumé parsing, founder matching and email-domain checks. [Live demo](https://sutra-weld.vercel.app)
+- **[Dxora](https://github.com/deveshsingh641/Dxora)** — A FastAPI service that publishes one validated message across six platforms in parallel, with independent failure handling.
+- **[Arena360 AI](https://github.com/deveshsingh641/Gen_AI_Project)** — A stadium operations dashboard and multilingual fan assistant with a Gemini integration and local fallback. [Demo](https://gen-ai-project-beryl.vercel.app)
 
 </details>
 
+### Engineering experience
+
+**Full-Stack Development Intern · Thiranex** | Aug–Sep 2026
+
+Worked on a MERN e-commerce platform, building REST APIs, authentication and role-based workflows.
+
+| **79%** | **36/36** | **300+** |
+|---|---|---|
+| Lower MongoDB query latency (180 ms → 38 ms) | Automated tests passing | DSA problems solved |
+
 ### Tech stack
 
-<img width="150" src="https://skillicons.dev/icons?i=ts,react,tailwind,nextjs&amp;theme=dark" alt="Frontend — TypeScript, React, Tailwind CSS, Next.js">　<img width="150" src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi&amp;theme=dark" alt="Backend — Node.js, Express, Python, FastAPI">　<img width="110" src="https://skillicons.dev/icons?i=mongodb,mysql,git&amp;theme=dark" alt="Data and tools — MongoDB, MySQL, Git">
+<img width="180" src="https://skillicons.dev/icons?i=cpp,js,ts,python&amp;theme=dark" alt="Languages — C++, JavaScript, TypeScript, Python">　<img width="180" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&amp;theme=dark" alt="Frontend — React, Next.js, Tailwind CSS, Vite">　<img width="160" src="https://skillicons.dev/icons?i=nodejs,express,fastapi&amp;theme=dark" alt="Backend — Node.js, Express, FastAPI">　<img width="190" src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite,git,github&amp;theme=dark" alt="Databases and tools — MongoDB, MySQL, PostgreSQL, SQLite, Git, GitHub">
 
 <img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
 
@@ -145,7 +161,10 @@ Byte keeps each upgrade once earned.
 <!-- activity -->
 - 30 Dec 2026 · **[ClassIntel](https://github.com/deveshsingh641/ClassIntel/commit/b64e4ce79ff7845b30842c979441cd5930216c5f)** · `fix(auth): sync user session and clear query cache across browser tabs`
 - 21 Dec 2026 · **[ResumeRoast](https://github.com/deveshsingh641/ResumeRoast/commit/283abf1e55d05a183fe3928b715e41ca8fb14a36)** · `feat(paywall): gate Issue #2+ fixes & Fixed ATS .md behind ₹29 pass w…`
+- 16 Dec 2026 · **[Sutra](https://github.com/deveshsingh641/Sutra/commit/f271c9e8063051337fac866175bbb160cf573219)** · `Add anti-hype email linter and proof-of-work card in messages`
 - 08 Dec 2026 · **[Gen_AI_Project](https://github.com/deveshsingh641/Gen_AI_Project/commit/568c5833c1091b34f18de4ae2565b80eea79b104)** · `Document Arena360 AI with an animated example and project guide`
+- 17 Nov 2026 · **[Dxora](https://github.com/deveshsingh641/Dxora/commit/572494f8250b18739eee3d8251712bdbc9dc902a)** · `Add README documentation and demo script`
+- 17 Aug 2026 · **[TaskFlow](https://github.com/deveshsingh641/TaskFlow/commit/5b4758cb83f81757343eaede0097e15a6ea49acc)** · `updated-changes`
 <!-- /activity -->
 
 <img width="100%" alt="" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/divider.svg">
