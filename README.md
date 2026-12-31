@@ -1,8 +1,8 @@
 <!-- scene -->
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-61f3f43b4fbc.svg">
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-light-61f3f43b4fbc.svg">
-<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-61f3f43b4fbc.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte coding on the rooftop">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-d51b7c2ec806.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-light-d51b7c2ec806.svg">
+<img width="100%" src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/byte/renders/byte-d51b7c2ec806.svg" alt="Devesh Singh · Full-stack developer · Applied AI · Byte coding on the rooftop">
 </picture>
 <!-- /scene -->
 
