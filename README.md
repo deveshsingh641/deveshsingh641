@@ -8,7 +8,7 @@
 
 I’m Devesh, an IT student at **ABES Engineering College** graduating in **2027**. I build full-stack products with reliable APIs, real-time workflows and practical AI features, from classroom analytics to developer-focused tools.
 
-🟢 **Open to internships and full-time roles**　·　[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://in.linkedin.com/in/deveshsingh64) · [Email](mailto:deveshsingh20666@gmail.com) · [X](https://x.com/harshhere_666)
+🟢 **Open to internships and full-time roles**　·　[Portfolio](https://www.deveshdev.live/) · [LinkedIn](https://www.linkedin.com/in/deveshsingh64/) · [Email](mailto:deveshsingh20666@gmail.com) · [X](https://x.com/harshhere_666)
 
 <img src="https://komarev.com/ghpvc/?username=deveshsingh641&style=flat-square&color=6c63ff&label=PROFILE+VIEWS" alt="Profile views">
 
@@ -57,7 +57,7 @@ React · FastAPI · Python · Gemini
 
 </details>
 
-<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/3.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Portfolio](https://www.deveshdev.live/)** — An interactive 3D portfolio where visitors can explore engineering projects through Three.js scenes and open detailed case studies. [Source code](https://github.com/deveshsingh641/Portfolio_Devesh)
+<img src="https://raw.githubusercontent.com/deveshsingh641/deveshsingh641/main/assets/signal/3.svg" width="23" align="absmiddle" alt=""> &nbsp;**[Portfolio](https://www.deveshdev.live/)** — An interactive 3D portfolio where visitors can explore engineering projects through Three.js scenes and open detailed case studies.
 
 <details>
 <summary>Preview · How are the 3D scenes built?</summary>
