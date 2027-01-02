@@ -7,7 +7,7 @@ from urllib.error import HTTPError
 import os, re, sys, time
 
 sites = ["https://lecture-feedback-system.vercel.app","https://www.deveshdev.live/?project=agrisense","https://resume-roast-lemon.vercel.app","https://www.deveshdev.live/","https://gen-ai-project-beryl.vercel.app","https://sutra-weld.vercel.app"]
-hosts = {urlsplit(url).hostname for url in sites} | {'github.com', 'raw.githubusercontent.com', 'skillicons.dev', 'github-profile-summary-cards.vercel.app', 'in.linkedin.com', 'x.com', 'open-meteo.com'}
+hosts = {urlsplit(url).hostname for url in sites} | {'github.com', 'raw.githubusercontent.com', 'skillicons.dev', 'github-profile-summary-cards.vercel.app', 'in.linkedin.com', 'www.linkedin.com', 'linkedin.com', 'x.com', 'open-meteo.com'}
 links = set(sites)
 for url in re.findall(r'https://[^"\s)<>]+', Path('README.md').read_text()):
     if urlsplit(url).hostname in hosts:
@@ -26,7 +26,13 @@ def check(url):
                 return ('OK', url, response.status)
         except HTTPError as exc:
             reason = str(exc.code)
-            if exc.code in (403,429):
+            if exc.code in (403,429) or (
+                exc.code == 999 and urlsplit(url).hostname in {
+                    'linkedin.com', 'www.linkedin.com', 'in.linkedin.com'
+                }
+            ):
+                # LinkedIn returns 999 to automated clients; keep it visible as
+                # blocked, not OK. Required deployments still fail if blocked.
                 return ('Blocked', url, reason)
         except (ValueError, OSError) as exc:
             reason = type(exc).__name__
